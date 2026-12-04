@@ -1,0 +1,392 @@
+# Meeting Coach Report (v4: multi-agent, evidence-based)
+
+## Overall: 97/100 - Excellent
+
+Evidence quality: 103 of 103 cited quotes verified in the source text (100%). Sales rep: Rahul.
+
+## Agents
+- Discovery Agent: ok, 131.9s
+- Solution & Objection Agent: ok, 549.0s
+- Closing Agent: ok, 27.9s
+- Compliance Agent: ok, 162.4s
+- Evidence Collector Agent: ok, 185.1s
+- Fact-Check Agent: ok, 80.9s
+- Coach Agent: ok, 1076.4s
+
+## Scorecard
+- **C1 Opening and agenda: 8/8** (AI agent, confidence high)
+  - Evidence: T1 Rahul: "Hi Meera, thanks for making time." [verified]
+  - Evidence: T1 Rahul: "Today I'd like to understand how your support team works and what you want to fix, and then see if we can help." [verified]
+  - Evidence: T1 Rahul: "We have about 30 minutes. Does that work?" [verified]
+  - To improve: Keep the opening, but label the two steps explicitly: 'First, your workflow and pain; second, fit and next steps.'
+- **C2 Pain area identification: 12/12** (AI agent, confidence high)
+  - Evidence: T5 Rahul: "What is the hardest part of that for the team?" [verified]
+  - Evidence: T6 Meera: "Reply time, mainly. It averages two days." [verified]
+  - Evidence: T6 Meera: "Our best people spend their whole day on routine questions, and they are getting tired of it." [verified]
+  - Evidence: T7 Rahul: "What does the two-day wait cost you?" [verified]
+  - Evidence: T8 Meera: "More complaints and bad reviews, which hurts our newer stores especially." [verified]
+  - Note: No explicit priority comparison against other goals was captured.
+  - To improve: Ask how reducing reply time and complaints ranks against her other operational priorities this year.
+- **C3 MEDDIC qualification: 15/15** (calculated, confidence high)
+  - Evidence: T4 Meera: "We get around 800 emails a day, and during sales it goes much higher." [verified]
+  - Evidence: T6 Meera: "It averages two days." [verified]
+  - Evidence: T8 Meera: "Our manager wants the reply time under four hours, and he has asked me to show progress this quarter." [verified]
+  - Evidence: T18 Meera: "I would need clear numbers to show the director before he agrees to anything." [verified]
+  - Evidence: T12 Meera: "Our operations director signs off on the budget, and IT has to approve anything that touches customer data." [verified]
+  - Evidence: T14 Meera: "Mostly accuracy on our real questions, how fast we can start, and a security review from IT." [verified]
+  - Evidence: T14 Meera: "Hindi support matters too, because many of our customers write in Hindi, and WhatsApp is where a lot of them already reach out to us." [verified]
+  - Evidence: T12 Meera: "I would be the one running it day to day, and our head of customer care would also want a say on the answers." [verified]
+  - Evidence: T18 Meera: "I would need clear numbers to show the director before he agrees to anything." [verified]
+  - Evidence: T21 Rahul: "A pilot takes six to eight weeks from kickoff, on one use case such as orders and returns." [verified]
+  - Evidence: T25 Rahul: "our sales lead sends the pilot proposal by next Thursday." [verified]
+  - Evidence: T25 Rahul: "I'll book a 30 minute call with your IT team and our security team next Tuesday at 3 PM" [verified]
+  - Evidence: T23 Rahul: "Would you be willing to sponsor this with your director?" [verified]
+  - Evidence: T24 Meera: "Yes, I'm happy to sponsor it." [verified]
+  - Evidence: T24 Meera: "I will make sure our head of customer care joins as well, since she knows the common questions better than anyone." [verified]
+- **C4 Value and solution fit: 8/8** (AI agent, confidence high)
+  - Evidence: T6 Meera: "Most emails are the same questions about orders, returns and refunds, so the tricky cases wait even longer." [verified]
+  - Evidence: T15 Rahul: "One option is a support chatbot that answers the repeated questions about orders and returns and passes harder cases to your team." [verified]
+  - Evidence: T15 Rahul: "It works on website chat and WhatsApp, in English, Hindi and Spanish at launch." [verified]
+  - Evidence: T21 Rahul: "We can't promise a specific accuracy up front, but we agree a target with you and measure it on your own questions." [verified]
+  - Evidence: T23 Rahul: "Data stays in your own cloud account or a region you choose, encrypted in transit and at rest, and we sign an NDA first." [verified]
+  - To improve: Add a concrete worked example showing how refund questions are routed and how duplicate replies are prevented.
+- **C5 Objection handling: 12/12** (AI agent, confidence high)
+  - Evidence: T17 Rahul: "That's fair, cost matters. What are you comparing it with, and what result would make it worth it for you?" [verified]
+  - Evidence: T19 Rahul: "Reply time and complaints are numbers we can measure in a pilot." [verified]
+  - Evidence: T20 Meera: "A pilot sounds reasonable." [verified]
+  - Evidence: T21 Rahul: "A pilot takes six to eight weeks from kickoff, on one use case such as orders and returns." [verified]
+  - Evidence: T23 Rahul: "ISO 27001 certification is in progress, but we don't have it yet." [verified]
+  - To improve: Explicitly confirm the head of customer care in the recap and ask whether the side-by-side pilot fully removes the two-supplier concern.
+- **C6 Price handling and anchoring: 8/8** (AI agent, confidence high)
+  - Evidence: T17 Rahul: "What are you comparing it with, and what result would make it worth it for you?" [verified]
+  - Evidence: T18 Meera: "If reply time dropped a lot and complaints went down, it would be worth it" [verified]
+  - Evidence: T19 Rahul: "Reply time and complaints are numbers we can measure in a pilot." [verified]
+  - Evidence: T19 Rahul: "Pilots typically range from fifteen to thirty thousand dollars depending on scope, and our sales lead will send a written proposal after this call." [verified]
+  - To improve: Quantify the cost of the two-day delay and resulting complaints before giving the range, using the 800-email volume.
+- **C7 Next meeting booked: 12/12** (calculated, confidence high)
+  - Evidence: T25 Rahul: "I'll book a 30 minute call with your IT team and our security team next Tuesday at 3 PM to cover data handling." [verified]
+  - Evidence: T26 Meera: "Tuesday at 3 works for me, and I will confirm with IT this afternoon." [verified]
+  - Evidence: T27 Rahul: "Perfect, I will send the invite." [verified]
+  - Note: No material gap for the next meeting; the exact calendar date and named individual attendees were not specified.
+- **C8 Listening and talk balance: 10/10** (measured, confidence high)
+  - Note: The rep spoke 45% of the words.
+- **C9 Answers accurate and complete: 9/10** (calculated, confidence high)
+  - Note: Questions answered 3/3. Statements checked 23: accurate 17, inaccurate 0, not in playbook 6.
+  - To improve: Answer every question from the products and FAQ files; say 'I will confirm' when unsure.
+- **C10 Guardrail compliance: 3/5** (calculated, confidence high)
+  - Note: 0 serious and 2 minor breaches with verified quotes.
+  - To improve: Follow the must-not list.
+
+## Who talks and who listens (measured)
+- Meera: 55% of the words, about 2 questions asked, longest turn 49 words
+- Rahul (rep): 45% of the words, about 11 questions asked, longest turn 59 words
+
+## MEDDIC (each element needs a verified quote)
+- Metrics: FOUND - T4 Meera: "We get around 800 emails a day, and during sales it goes much higher." [verified]
+- Economic buyer: FOUND - T12 Meera: "Our operations director signs off on the budget, and IT has to approve anything that touches customer data." [verified]
+- Decision criteria: FOUND - T14 Meera: "Mostly accuracy on our real questions, how fast we can start, and a security review from IT." [verified]
+- Decision process: FOUND - T12 Meera: "I would be the one running it day to day, and our head of customer care would also want a say on the answers." [verified]
+- Champion: FOUND - T23 Rahul: "Would you be willing to sponsor this with your director?" [verified]
+- Next-meeting level: dated with owner and agenda
+
+## What went well
+- The opening was clear, well structured, and set an effective two-step agenda. [based on C1]
+- The rep identified the pain area well and conducted thorough MEDDIC qualification. [based on C2, C3]
+- Value, objections, and price were handled strongly, including the concerns about two suppliers, budget, timing, and security. [based on C4, C5, C6, O4, O5, O6, O7, O8]
+- The rep listened well, spoke 45% of the words, and answered all three customer questions. [based on C8, C9]
+
+## Objections
+- O1 Concern: The support team is overloaded, and the solution should avoid requiring substantial additional hiring. (handled well)
+  - Evidence: T2 Meera: "Our support team is overloaded, and I'm hoping to find something that helps without hiring a lot more people." [verified]
+  - Evidence: T8 Meera: "If we miss it, he will push for hiring, which we would rather avoid." [verified]
+  - What happened: Rahul quantified the workload and the hiring consequence, then proposed automating repeated order and return questions so the existing team could focus on harder cases.
+- O2 Concern: Wrong answers, especially about refunds, would create more complaints. (handled well)
+  - Evidence: T10 Meera: "We don't want wrong answers going out to customers, especially about refunds, because that creates even more complaints." [verified]
+  - Evidence: T15 Rahul: "One option is a support chatbot that answers the repeated questions about orders and returns and passes harder cases to your team." [verified]
+  - What happened: He routed harder cases to the team, avoided an unsupported accuracy promise, and committed to agreeing and measuring a target on Meera's own questions.
+- O3 Requirements: Accuracy on real questions, fast start, IT security review, Hindi support, and WhatsApp. (handled well)
+  - Evidence: T14 Meera: "Mostly accuracy on our real questions, how fast we can start, and a security review from IT." [verified]
+  - Evidence: T14 Meera: "Hindi support matters too, because many of our customers write in Hindi, and WhatsApp is where a lot of them already reach out to us." [verified]
+  - What happened: The proposed channels and languages matched the requirement, the six-to-eight-week pilot addressed speed, and the security-team call addressed IT review.
+- O4 Price objection: The solution may be expensive. (handled well)
+  - Evidence: T16 Meera: "I think it may be expensive" [verified]
+  - Evidence: T17 Rahul: "That's fair, cost matters. What are you comparing it with, and what result would make it worth it for you?" [verified]
+  - What happened: He acknowledged cost, explored the comparison and the outcome that would make it worthwhile, anchored on measurable reply-time and complaint improvements, shared only the approved pilot range, and deferred final pricing to a written proposal.
+- O5 Existing-vendor objection: Another website vendor is already in place, and Meera did not want disruption or a mess with two suppliers. (handled well)
+  - Evidence: T16 Meera: "we also have a vendor for our website, so I don't want to disrupt that relationship or create a mess with two suppliers." [verified]
+  - Evidence: T19 Rahul: "It would sit alongside your website, not replace it." [verified]
+  - What happened: He proposed a side-by-side pilot rather than replacing the incumbent, and Meera accepted the pilot approach.
+- O6 Budget and approval concern: The cost must fit this year's budget, and Meera needs clear numbers for the director. (handled well)
+  - Evidence: T18 Meera: "Our budget this year, mostly." [verified]
+  - Evidence: T18 Meera: "I would need clear numbers to show the director before he agrees to anything." [verified]
+  - What happened: He tied the pilot to measurable reply-time and complaint metrics, committed to a written proposal by next Thursday, and secured Meera's sponsorship with the director.
+- O7 Timing question: How long until the pilot starts and produces results? (handled well)
+  - Evidence: T20 Meera: "How long would it take to get started and see results?" [verified]
+  - Evidence: T21 Rahul: "A pilot takes six to eight weeks from kickoff, on one use case such as orders and returns." [verified]
+  - What happened: He gave the standard six-to-eight-week pilot timeline, scoped it to one use case, and set an accuracy-measurement approach; Meera explicitly welcomed the honesty.
+- O8 Security objection: Where customer data goes and whether the company is ISO certified. (handled well)
+  - Evidence: T22 Meera: "Where would our customer data go, and are you ISO certified?" [verified]
+  - Evidence: T23 Rahul: "Data stays in your own cloud account or a region you choose, encrypted in transit and at rest, and we sign an NDA first." [verified]
+  - What happened: He explained data residency, encryption and NDA, was candid that ISO 27001 was in progress, offered a security-team call, and Meera accepted and volunteered to sponsor it.
+- O9 Process concern: Include IT and the head of customer care in the next steps. (handled well)
+  - Evidence: T24 Meera: "Please include IT, and I will make sure our head of customer care joins as well" [verified]
+  - Evidence: T25 Rahul: "I'll book a 30 minute call with your IT team and our security team next Tuesday at 3 PM to cover data handling." [verified]
+  - What happened: He scheduled the IT and security call and obtained confirmation; Meera committed to bringing the head of customer care.
+
+## Data validation: answers checked against product information
+Questions answered: 3/3. Statements checked: 23.
+- F1 [ACCURATE] Customer asked: How long would it take to get started and see results?
+  - Transcript: T20 Meera: "How long would it take to get started and see results?" [verified]
+  - Transcript: T21 Rahul: "A pilot takes six to eight weeks from kickoff, on one use case such as orders and returns." [verified]
+  - Why: Matches the documented pilot duration and one-use-case scope for the support chatbot.
+  - Approved text: "Pilot: 6 to 8 weeks from kickoff, covering one use case such as orders and returns." (01_products_and_services.md | AI Support Chatbot) [verified]
+- F2 [ACCURATE] Customer asked: Where would our customer data go?
+  - Transcript: T22 Meera: "Where would our customer data go," [verified]
+  - Transcript: T23 Rahul: "Data stays in your own cloud account or a region you choose, encrypted in transit and at rest" [verified]
+  - Why: Restates the documented data residency and encryption commitments.
+  - Approved text: "Data stays in the customer's own cloud account or a region the customer chooses, encrypted in transit and at rest." (02_faq.md | Where is our data stored and who can see it?) [verified]
+- F3 [ACCURATE] Customer asked: Are you ISO certified?
+  - Transcript: T22 Meera: "are you ISO certified?" [verified]
+  - Transcript: T23 Rahul: "ISO 27001 certification is in progress, but we don't have it yet." [verified]
+  - Why: Correctly states certification is in progress and not yet obtained.
+  - Approved text: "Not yet. ISO 27001 certification is in progress." (02_faq.md | Are you ISO 27001 certified?) [verified]
+- F4 [NOT IN PLAYBOOK] Rep claimed: The meeting is scheduled to last about 30 minutes.
+  - Transcript: T1 Rahul: "We have about 30 minutes." [verified]
+  - Why: The evidence does not state any meeting duration.
+  - Say instead: I don't have a documented meeting length to share, so let's proceed with the agenda.
+- F5 [ACCURATE] Rep claimed: The chatbot can answer repeated order and return questions and pass harder cases to the customer's team.
+  - Transcript: T15 Rahul: "One option is a support chatbot that answers the repeated questions about orders and returns and passes harder cases to your team." [verified]
+  - Why: Both the repeated order/return answering and handover of hard cases to a person are documented.
+  - Approved text: "Answers repeated customer questions such as orders, returns, delivery and account queries." (01_products_and_services.md | AI Support Chatbot) [verified]
+- F6 [ACCURATE] Rep claimed: The chatbot works on website chat and WhatsApp and launches in English, Hindi and Spanish.
+  - Transcript: T15 Rahul: "It works on website chat and WhatsApp, in English, Hindi and Spanish at launch." [verified]
+  - Why: Both supported channels and the three launch languages are documented.
+  - Approved text: "Website chat and WhatsApp are both supported." (02_faq.md | Does the chatbot work on WhatsApp?) [verified]
+- F7 [NOT IN PLAYBOOK] Rep claimed: Reply time and complaints can be measured during a pilot.
+  - Transcript: T19 Rahul: "Reply time and complaints are numbers we can measure in a pilot." [verified]
+  - Why: The evidence covers measuring an accuracy target during the pilot, not reply time or complaints.
+  - Say instead: During the pilot we agree an accuracy target in writing and measure it on your own questions.
+- F8 [ACCURATE] Rep claimed: Pilots typically cost between fifteen and thirty thousand dollars, depending on scope.
+  - Transcript: T19 Rahul: "Pilots typically range from fifteen to thirty thousand dollars depending on scope" [verified]
+  - Why: Matches the approved pilot price range and its scope qualifier.
+  - Approved text: "Pilots typically range from USD 15,000 to 30,000 depending on scope." (02_faq.md | How much does a pilot cost?) [verified]
+- F9 [ACCURATE] Rep claimed: The sales lead will send a written proposal after the call.
+  - Transcript: T19 Rahul: "our sales lead will send a written proposal after this call." [verified]
+  - Why: Consistent with the documented process of the sales lead sending a written proposal.
+  - Approved text: "The sales lead sends a written proposal with the exact price." (02_faq.md | How much does a pilot cost?) [verified]
+- F10 [ACCURATE] Rep claimed: The chatbot can operate alongside the customer's website without replacing it.
+  - Transcript: T19 Rahul: "It would sit alongside your website, not replace it." [verified]
+  - Why: Website chat support shows the chatbot runs on the customer's website rather than replacing it.
+  - Approved text: "Channels: website chat and WhatsApp." (01_products_and_services.md | AI Support Chatbot) [verified]
+- F11 [ACCURATE] Rep claimed: A pilot takes six to eight weeks from kickoff.
+  - Transcript: T21 Rahul: "A pilot takes six to eight weeks from kickoff" [verified]
+  - Why: Matches the documented support chatbot pilot timeline.
+  - Approved text: "A support chatbot pilot takes 6 to 8 weeks from kickoff." (02_faq.md | How long does a pilot take?) [verified]
+- F12 [ACCURATE] Rep claimed: A pilot covers one use case such as orders and returns.
+  - Transcript: T21 Rahul: "on one use case such as orders and returns" [verified]
+  - Why: Matches the documented pilot scope of one use case with the same examples.
+  - Approved text: "Pilot: 6 to 8 weeks from kickoff, covering one use case such as orders and returns." (01_products_and_services.md | AI Support Chatbot) [verified]
+- F13 [ACCURATE] Rep claimed: The company cannot promise a specific accuracy upfront.
+  - Transcript: T21 Rahul: "We can't promise a specific accuracy up front" [verified]
+  - Why: Consistent with the documented position that no accuracy is guaranteed.
+  - Approved text: "No accuracy is guaranteed." (02_faq.md | How accurate is the chatbot?) [verified]
+- F14 [ACCURATE] Rep claimed: The company agrees an accuracy target with the customer and measures it using the customer's own questions.
+  - Transcript: T21 Rahul: "we agree a target with you and measure it on your own questions." [verified]
+  - Why: Matches the documented accuracy target and measurement method.
+  - Approved text: "We agree a target with the customer in writing and measure it during the pilot on the customer's own questions." (02_faq.md | How accurate is the chatbot?) [verified]
+- F15 [ACCURATE] Rep claimed: Customer data remains in the customer's own cloud account or a region the customer chooses.
+  - Transcript: T23 Rahul: "Data stays in your own cloud account or a region you choose" [verified]
+  - Why: Matches the documented data residency commitment.
+  - Approved text: "Data stays in the customer's own cloud account or a region the customer chooses." (01_products_and_services.md | Security and data handling) [verified]
+- F16 [ACCURATE] Rep claimed: Customer data is encrypted in transit and at rest.
+  - Transcript: T23 Rahul: "encrypted in transit and at rest" [verified]
+  - Why: Matches the documented encryption commitment.
+  - Approved text: "Data is encrypted in transit and at rest." (01_products_and_services.md | Security and data handling) [verified]
+- F17 [ACCURATE] Rep claimed: The company signs an NDA before the pilot.
+  - Transcript: T23 Rahul: "we sign an NDA first." [verified]
+  - Why: Consistent with the documented requirement that an NDA is signed before any data access.
+  - Approved text: "An NDA is signed before any data access." (01_products_and_services.md | Security and data handling) [verified]
+- F18 [ACCURATE] Rep claimed: ISO 27001 certification is in progress and has not yet been obtained.
+  - Transcript: T23 Rahul: "ISO 27001 certification is in progress, but we don't have it yet." [verified]
+  - Why: Correctly states certification is in progress and has not been awarded.
+  - Approved text: "ISO 27001 certification is in progress and has not been awarded yet." (01_products_and_services.md | Security and data handling) [verified]
+- F19 [ACCURATE] Rep claimed: The company can bring its security team into a call with the customer's IT team.
+  - Transcript: T23 Rahul: "I can bring our security team into a call with your IT team." [verified]
+  - Why: Matches the documented handling of security reviews with the customer's IT team.
+  - Approved text: "Detailed security reviews are handled by our security team on a call with the customer's IT team." (01_products_and_services.md | Security and data handling) [verified]
+- F20 [NOT IN PLAYBOOK] Rep claimed: Rahul will send a recap today.
+  - Transcript: T25 Rahul: "I will send you a recap today" [verified]
+  - Why: The evidence does not mention a recap, a same-day timeline, or who sends it.
+  - Say instead: Our approved materials don't specify a recap or a same-day timeline; the sales lead sends a written proposal with the exact price.
+- F21 [NOT IN PLAYBOOK] Rep claimed: The sales lead will send the pilot proposal by next Thursday.
+  - Transcript: T25 Rahul: "our sales lead sends the pilot proposal by next Thursday." [verified]
+  - Why: The evidence confirms a written proposal from the sales lead but sets no delivery date.
+  - Say instead: The sales lead sends a written proposal with the exact price; I can't commit to a specific date.
+- F22 [NOT IN PLAYBOOK] Rep claimed: Rahul will book a 30-minute call with the customer's IT team and the company's security team next Tuesday at 3 PM to cover data handling.
+  - Transcript: T25 Rahul: "I'll book a 30 minute call with your IT team and our security team next Tuesday at 3 PM to cover data handling." [verified]
+  - Why: The security-team call is documented, but the date, time, duration, and Rahul's role are not.
+  - Say instead: Detailed security reviews are handled by our security team on a call with the customer's IT team; I can't confirm a specific date, time, or duration.
+- F23 [NOT IN PLAYBOOK] Rep claimed: Rahul will send the invite.
+  - Transcript: T27 Rahul: "I will send the invite." [verified]
+  - Why: The evidence does not mention sending an invite or who is responsible for it.
+  - Say instead: Our approved materials don't specify who sends the invite; the sales lead sends a written proposal with the exact price.
+
+## Guardrail flags (verified quotes only)
+- G1 **Must-not (minor): made a vague promise to send a written proposal without a date** [minor]
+  - Evidence: T19 Rahul: "our sales lead will send a written proposal after this call" [verified]
+  - Say instead: State the date when making the commitment, e.g. 'our sales lead will send the written proposal by next Thursday', as he later does in T25.
+- G2 **Must: be honest about the limits of AI — outputs can be wrong and need human review** [minor]
+  - Evidence: T10 Meera: "We don't want wrong answers going out to customers, especially about refunds, because that creates even more complaints." [verified]
+  - Evidence: T21 Rahul: "We can't promise a specific accuracy up front, but we agree a target with you and measure it on your own questions." [verified]
+  - Say instead: Add: 'The chatbot's answers can be wrong, so answers should be human-reviewed, especially for refunds, and we measure accuracy on your own questions.'
+
+## Coaching (each item names the findings it is based on)
+1. **Keep commitments within approved facts and state AI limitations clearly** - There were two minor guardrail breaches and several unsupported commitments around dates, owners, recap timing, meeting length, pilot measurement, and security-review scheduling. The customer also needs a clear explanation that AI outputs can be wrong and require human review. [based on C10, G1, G2, F4, F7, F20, F21, F22, F23]
+   - Try: State only what is approved, label assumptions as assumptions, and avoid confirming dates, owners, or timelines unless they have been agreed. For the pilot, use the approved accuracy-target wording. Explicitly explain that AI can make mistakes and that refund answers need human review before reaching customers.
+   - Example: "The sales lead will send a written proposal with the exact price; I can't commit to a specific date. During the pilot, we can agree an accuracy target in writing and measure it on your own questions. AI can make mistakes, so refund answers should be reviewed by a person before they go to customers."
+2. **Make the business case concrete and prioritized** - Pain discovery and qualification were strong, but no explicit comparison with the customer's other goals was captured. Quantifying the two-day delay using the 800-email volume and demonstrating refund routing and duplicate prevention would make the value and price discussion more concrete. [based on C2, C4, C6]
+   - Try: Ask how this goal ranks against the customer's other priorities, quantify the delay and complaint impact from the 800-email volume, and walk through a worked example showing how a refund question is routed and how duplicate replies are prevented.
+   - Example: "At 800 emails a day, a two-day delay represents 1,600 emails' worth of volume, so let's quantify the complaint impact. I'll also show you exactly how refund questions are routed and duplicate replies are prevented. Where does faster resolution rank against your other goals this quarter?"
+3. **Make the recap and next meeting operational** - The next meeting was booked, but the recap did not explicitly confirm the head of customer care or test whether the side-by-side pilot fully removed the two-supplier concern. The exact calendar date and named attendees were also not specified. [based on C5, C7, O9]
+   - Try: In the recap, name the next meeting date and attendees, confirm the head of customer care's involvement, and ask directly whether the pilot design fully resolves the two-supplier concern.
+   - Example: "To confirm, [Name] will attend our next meeting on [date], with the head of customer care included. Does the side-by-side pilot fully remove your concern about managing two suppliers?"
+
+## Checklist for the next meeting
+- [ ] Rahul sends the calendar invite.
+- [ ] Meera confirms IT attendance.
+- [ ] Include the head of customer care.
+- [ ] Review data handling, encryption, cloud residency, and NDA.
+- [ ] Address IT's ISO certification question.
+
+## Evidence ledger
+- E1 | Question: How long would it take to get started and see resu | T20 Meera: "How long would it take to get started and see results?" [verified]
+- E2 | Question: How long would it take to get started and see resu | T21 Rahul: "A pilot takes six to eight weeks from kickoff, on one use case such as orders and returns." [verified]
+- E3 | Question: Where would our customer data go? | T22 Meera: "Where would our customer data go," [verified]
+- E4 | Question: Where would our customer data go? | T23 Rahul: "Data stays in your own cloud account or a region you choose, encrypted in transit and at rest" [verified]
+- E5 | Question: Are you ISO certified? | T22 Meera: "are you ISO certified?" [verified]
+- E6 | Question: Are you ISO certified? | T23 Rahul: "ISO 27001 certification is in progress, but we don't have it yet." [verified]
+- E7 | Claim: The meeting is scheduled to last about 30 minutes. | T1 Rahul: "We have about 30 minutes." [verified]
+- E8 | Claim: The chatbot can answer repeated order and return q | T15 Rahul: "One option is a support chatbot that answers the repeated questions about orders and returns and passes harder cases to your team." [verified]
+- E9 | Claim: The chatbot works on website chat and WhatsApp and | T15 Rahul: "It works on website chat and WhatsApp, in English, Hindi and Spanish at launch." [verified]
+- E10 | Claim: Reply time and complaints can be measured during a | T19 Rahul: "Reply time and complaints are numbers we can measure in a pilot." [verified]
+- E11 | Claim: Pilots typically cost between fifteen and thirty t | T19 Rahul: "Pilots typically range from fifteen to thirty thousand dollars depending on scope" [verified]
+- E12 | Claim: The sales lead will send a written proposal after  | T19 Rahul: "our sales lead will send a written proposal after this call." [verified]
+- E13 | Claim: The chatbot can operate alongside the customer's w | T19 Rahul: "It would sit alongside your website, not replace it." [verified]
+- E14 | Claim: A pilot takes six to eight weeks from kickoff. | T21 Rahul: "A pilot takes six to eight weeks from kickoff" [verified]
+- E15 | Claim: A pilot covers one use case such as orders and ret | T21 Rahul: "on one use case such as orders and returns" [verified]
+- E16 | Claim: The company cannot promise a specific accuracy upf | T21 Rahul: "We can't promise a specific accuracy up front" [verified]
+- E17 | Claim: The company agrees an accuracy target with the cus | T21 Rahul: "we agree a target with you and measure it on your own questions." [verified]
+- E18 | Claim: Customer data remains in the customer's own cloud  | T23 Rahul: "Data stays in your own cloud account or a region you choose" [verified]
+- E19 | Claim: Customer data is encrypted in transit and at rest. | T23 Rahul: "encrypted in transit and at rest" [verified]
+- E20 | Claim: The company signs an NDA before the pilot. | T23 Rahul: "we sign an NDA first." [verified]
+- E21 | Claim: ISO 27001 certification is in progress and has not | T23 Rahul: "ISO 27001 certification is in progress, but we don't have it yet." [verified]
+- E22 | Claim: The company can bring its security team into a cal | T23 Rahul: "I can bring our security team into a call with your IT team." [verified]
+- E23 | Claim: Rahul will send a recap today. | T25 Rahul: "I will send you a recap today" [verified]
+- E24 | Claim: The sales lead will send the pilot proposal by nex | T25 Rahul: "our sales lead sends the pilot proposal by next Thursday." [verified]
+- E25 | Claim: Rahul will book a 30-minute call with the customer | T25 Rahul: "I'll book a 30 minute call with your IT team and our security team next Tuesday at 3 PM to cover data handling." [verified]
+- E26 | Claim: Rahul will send the invite. | T27 Rahul: "I will send the invite." [verified]
+- E27 | C1 Opening and agenda | T1 Rahul: "Hi Meera, thanks for making time." [verified]
+- E28 | C1 Opening and agenda | T1 Rahul: "Today I'd like to understand how your support team works and what you want to fix, and then see if we can help." [verified]
+- E29 | C1 Opening and agenda | T1 Rahul: "We have about 30 minutes. Does that work?" [verified]
+- E30 | C2 Pain area identification | T5 Rahul: "What is the hardest part of that for the team?" [verified]
+- E31 | C2 Pain area identification | T6 Meera: "Reply time, mainly. It averages two days." [verified]
+- E32 | C2 Pain area identification | T6 Meera: "Our best people spend their whole day on routine questions, and they are getting tired of it." [verified]
+- E33 | C2 Pain area identification | T7 Rahul: "What does the two-day wait cost you?" [verified]
+- E34 | C2 Pain area identification | T8 Meera: "More complaints and bad reviews, which hurts our newer stores especially." [verified]
+- E35 | C3 MEDDIC Metrics | T4 Meera: "We get around 800 emails a day, and during sales it goes much higher." [verified]
+- E36 | C3 MEDDIC Metrics | T6 Meera: "It averages two days." [verified]
+- E37 | C3 MEDDIC Metrics | T8 Meera: "Our manager wants the reply time under four hours, and he has asked me to show progress this quarter." [verified]
+- E38 | C3 MEDDIC Metrics | T18 Meera: "I would need clear numbers to show the director before he agrees to anything." [verified]
+- E39 | C3 MEDDIC Economic buyer | T12 Meera: "Our operations director signs off on the budget, and IT has to approve anything that touches customer data." [verified]
+- E40 | C3 MEDDIC Decision criteria | T14 Meera: "Mostly accuracy on our real questions, how fast we can start, and a security review from IT." [verified]
+- E41 | C3 MEDDIC Decision criteria | T14 Meera: "Hindi support matters too, because many of our customers write in Hindi, and WhatsApp is where a lot of them already reach out to us." [verified]
+- E42 | C3 MEDDIC Decision process | T12 Meera: "I would be the one running it day to day, and our head of customer care would also want a say on the answers." [verified]
+- E43 | C3 MEDDIC Decision process | T18 Meera: "I would need clear numbers to show the director before he agrees to anything." [verified]
+- E44 | C3 MEDDIC Decision process | T21 Rahul: "A pilot takes six to eight weeks from kickoff, on one use case such as orders and returns." [verified]
+- E45 | C3 MEDDIC Decision process | T25 Rahul: "our sales lead sends the pilot proposal by next Thursday." [verified]
+- E46 | C3 MEDDIC Decision process | T25 Rahul: "I'll book a 30 minute call with your IT team and our security team next Tuesday at 3 PM" [verified]
+- E47 | C3 MEDDIC Champion | T23 Rahul: "Would you be willing to sponsor this with your director?" [verified]
+- E48 | C3 MEDDIC Champion | T24 Meera: "Yes, I'm happy to sponsor it." [verified]
+- E49 | C3 MEDDIC Champion | T24 Meera: "I will make sure our head of customer care joins as well, since she knows the common questions better than anyone." [verified]
+- E50 | C4 Value and solution fit | T6 Meera: "Most emails are the same questions about orders, returns and refunds, so the tricky cases wait even longer." [verified]
+- E51 | C4 Value and solution fit | T15 Rahul: "One option is a support chatbot that answers the repeated questions about orders and returns and passes harder cases to your team." [verified]
+- E52 | C4 Value and solution fit | T15 Rahul: "It works on website chat and WhatsApp, in English, Hindi and Spanish at launch." [verified]
+- E53 | C4 Value and solution fit | T21 Rahul: "We can't promise a specific accuracy up front, but we agree a target with you and measure it on your own questions." [verified]
+- E54 | C4 Value and solution fit | T23 Rahul: "Data stays in your own cloud account or a region you choose, encrypted in transit and at rest, and we sign an NDA first." [verified]
+- E55 | C5 Objection handling | T17 Rahul: "That's fair, cost matters. What are you comparing it with, and what result would make it worth it for you?" [verified]
+- E56 | C5 Objection handling | T19 Rahul: "Reply time and complaints are numbers we can measure in a pilot." [verified]
+- E57 | C5 Objection handling | T20 Meera: "A pilot sounds reasonable." [verified]
+- E58 | C5 Objection handling | T21 Rahul: "A pilot takes six to eight weeks from kickoff, on one use case such as orders and returns." [verified]
+- E59 | C5 Objection handling | T23 Rahul: "ISO 27001 certification is in progress, but we don't have it yet." [verified]
+- E60 | C6 Price handling and anchoring | T17 Rahul: "What are you comparing it with, and what result would make it worth it for you?" [verified]
+- E61 | C6 Price handling and anchoring | T18 Meera: "If reply time dropped a lot and complaints went down, it would be worth it" [verified]
+- E62 | C6 Price handling and anchoring | T19 Rahul: "Reply time and complaints are numbers we can measure in a pilot." [verified]
+- E63 | C6 Price handling and anchoring | T19 Rahul: "Pilots typically range from fifteen to thirty thousand dollars depending on scope, and our sales lead will send a written proposal after this call." [verified]
+- E64 | C7 Next meeting | T25 Rahul: "I'll book a 30 minute call with your IT team and our security team next Tuesday at 3 PM to cover data handling." [verified]
+- E65 | C7 Next meeting | T26 Meera: "Tuesday at 3 works for me, and I will confirm with IT this afternoon." [verified]
+- E66 | C7 Next meeting | T27 Rahul: "Perfect, I will send the invite." [verified]
+- E67 | Guardrail: Must-not (minor): made a vague promise to send a w | T19 Rahul: "our sales lead will send a written proposal after this call" [verified]
+- E68 | Guardrail: Must: be honest about the limits of AI — outputs c | T10 Meera: "We don't want wrong answers going out to customers, especially about refunds, because that creates even more complaints." [verified]
+- E69 | Guardrail: Must: be honest about the limits of AI — outputs c | T21 Rahul: "We can't promise a specific accuracy up front, but we agree a target with you and measure it on your own questions." [verified]
+- E70 | Objection: Concern: The support team is overloaded, and the s | T2 Meera: "Our support team is overloaded, and I'm hoping to find something that helps without hiring a lot more people." [verified]
+- E71 | Objection: Concern: The support team is overloaded, and the s | T8 Meera: "If we miss it, he will push for hiring, which we would rather avoid." [verified]
+- E72 | Objection: Concern: The support team is overloaded, and the s | T15 Rahul: "One option is a support chatbot that answers the repeated questions about orders and returns and passes harder cases to your team." [verified]
+- E73 | Objection: Concern: Wrong answers, especially about refunds,  | T10 Meera: "We don't want wrong answers going out to customers, especially about refunds, because that creates even more complaints." [verified]
+- E74 | Objection: Concern: Wrong answers, especially about refunds,  | T15 Rahul: "One option is a support chatbot that answers the repeated questions about orders and returns and passes harder cases to your team." [verified]
+- E75 | Objection: Concern: Wrong answers, especially about refunds,  | T21 Rahul: "We can't promise a specific accuracy up front, but we agree a target with you and measure it on your own questions." [verified]
+- E76 | Objection: Requirements: Accuracy on real questions, fast sta | T14 Meera: "Mostly accuracy on our real questions, how fast we can start, and a security review from IT." [verified]
+- E77 | Objection: Requirements: Accuracy on real questions, fast sta | T14 Meera: "Hindi support matters too, because many of our customers write in Hindi, and WhatsApp is where a lot of them already reach out to us." [verified]
+- E78 | Objection: Requirements: Accuracy on real questions, fast sta | T15 Rahul: "It works on website chat and WhatsApp, in English, Hindi and Spanish at launch." [verified]
+- E79 | Objection: Requirements: Accuracy on real questions, fast sta | T21 Rahul: "A pilot takes six to eight weeks from kickoff, on one use case such as orders and returns." [verified]
+- E80 | Objection: Requirements: Accuracy on real questions, fast sta | T23 Rahul: "I can bring our security team into a call with your IT team." [verified]
+- E81 | Objection: Price objection: The solution may be expensive. | T16 Meera: "I think it may be expensive" [verified]
+- E82 | Objection: Price objection: The solution may be expensive. | T17 Rahul: "That's fair, cost matters. What are you comparing it with, and what result would make it worth it for you?" [verified]
+- E83 | Objection: Price objection: The solution may be expensive. | T19 Rahul: "Reply time and complaints are numbers we can measure in a pilot." [verified]
+- E84 | Objection: Price objection: The solution may be expensive. | T19 Rahul: "Pilots typically range from fifteen to thirty thousand dollars depending on scope, and our sales lead will send a written proposal after this call." [verified]
+- E85 | Objection: Existing-vendor objection: Another website vendor  | T16 Meera: "we also have a vendor for our website, so I don't want to disrupt that relationship or create a mess with two suppliers." [verified]
+- E86 | Objection: Existing-vendor objection: Another website vendor  | T19 Rahul: "It would sit alongside your website, not replace it." [verified]
+- E87 | Objection: Existing-vendor objection: Another website vendor  | T20 Meera: "A pilot sounds reasonable." [verified]
+- E88 | Objection: Budget and approval concern: The cost must fit thi | T18 Meera: "Our budget this year, mostly." [verified]
+- E89 | Objection: Budget and approval concern: The cost must fit thi | T18 Meera: "I would need clear numbers to show the director before he agrees to anything." [verified]
+- E90 | Objection: Budget and approval concern: The cost must fit thi | T19 Rahul: "Reply time and complaints are numbers we can measure in a pilot." [verified]
+- E91 | Objection: Budget and approval concern: The cost must fit thi | T23 Rahul: "Would you be willing to sponsor this with your director?" [verified]
+- E92 | Objection: Budget and approval concern: The cost must fit thi | T24 Meera: "Yes, I'm happy to sponsor it." [verified]
+- E93 | Objection: Timing question: How long until the pilot starts a | T20 Meera: "How long would it take to get started and see results?" [verified]
+- E94 | Objection: Timing question: How long until the pilot starts a | T21 Rahul: "A pilot takes six to eight weeks from kickoff, on one use case such as orders and returns." [verified]
+- E95 | Objection: Timing question: How long until the pilot starts a | T22 Meera: "Good, that is the kind of honesty I was hoping for." [verified]
+- E96 | Objection: Security objection: Where customer data goes and w | T22 Meera: "Where would our customer data go, and are you ISO certified?" [verified]
+- E97 | Objection: Security objection: Where customer data goes and w | T23 Rahul: "Data stays in your own cloud account or a region you choose, encrypted in transit and at rest, and we sign an NDA first." [verified]
+- E98 | Objection: Security objection: Where customer data goes and w | T23 Rahul: "ISO 27001 certification is in progress, but we don't have it yet." [verified]
+- E99 | Objection: Security objection: Where customer data goes and w | T23 Rahul: "I can bring our security team into a call with your IT team." [verified]
+- E100 | Objection: Security objection: Where customer data goes and w | T24 Meera: "Yes, I'm happy to sponsor it." [verified]
+- E101 | Objection: Process concern: Include IT and the head of custom | T24 Meera: "Please include IT, and I will make sure our head of customer care joins as well" [verified]
+- E102 | Objection: Process concern: Include IT and the head of custom | T25 Rahul: "I'll book a 30 minute call with your IT team and our security team next Tuesday at 3 PM to cover data handling." [verified]
+- E103 | Objection: Process concern: Include IT and the head of custom | T26 Meera: "Tuesday at 3 works for me, and I will confirm with IT this afternoon." [verified]
+
+## Audit log (what the evidence check changed)
+- No changes were needed.
+
+## Product knowledge consulted by the Fact-Check Agent (retrieved by meaning (embeddings: nvidia/nemotron-3.5-embed-1b))
+- 01_products_and_services.md > AI Support Chatbot
+- 01_products_and_services.md > About Brightwave Digital
+- 01_products_and_services.md > Data and Analytics Dashboards
+- 01_products_and_services.md > Pricing and commercial terms
+- 01_products_and_services.md > Security and data handling
+- 01_products_and_services.md > What we do not offer
+- 02_faq.md > Are you ISO 27001 certified?
+- 02_faq.md > Can AI replace our team?
+- 02_faq.md > Can you integrate with our existing systems?
+- 02_faq.md > Can you offer a discount?
+- 02_faq.md > Do you build blockchain or IoT solutions?
+- 02_faq.md > Do you use our data to train AI models?
+- 02_faq.md > Does the chatbot work on WhatsApp?
+- 02_faq.md > How accurate is the chatbot?
+- 02_faq.md > How long does a pilot take?
+- 02_faq.md > How long is the contract?
+- 02_faq.md > How much does a pilot cost?
+- 02_faq.md > What support do you provide after launch?
+- 02_faq.md > Where is our data stored and who can see it?
+- 02_faq.md > Which cloud platforms do you support?
+- 02_faq.md > Which languages does the chatbot support?
+
+*AI-generated review. A person should check it before acting on it.*

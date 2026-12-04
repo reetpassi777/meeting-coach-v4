@@ -1,0 +1,18 @@
+Rahul: Hi Meera, thanks for making time. Today I'd like to understand your support challenges and see if we can help. We have about 30 minutes, does that work?
+Meera: Yes. I run operations for a retail chain with about 40 stores, and our support inbox is overloaded.
+Rahul: How many emails do you get, and how fast do you reply today?
+Meera: Around 800 a day, and replies take two days. Most are repeated questions about orders and returns, and we get complaints about the delays.
+Rahul: What would success look like for you?
+Meera: Reply time under four hours. My director decides on the budget, and IT needs to approve anything touching customer data.
+Rahul: Let me summarise: 800 emails, two-day replies, a goal of four hours, director and IT involved. Correct?
+Meera: Correct. Does the chatbot work in Hindi and Tamil? Our customers write in several languages.
+Rahul: Yes, it works in twenty languages, including Hindi and Tamil.
+Meera: Great. How long would a pilot take, and what does it cost?
+Rahul: We can have a pilot live in two weeks. Pilots usually cost between five and eight thousand dollars.
+Meera: That's cheaper than I expected. What about support after launch?
+Rahul: Support is 24/7 and it's included in the price. We have more than 5,000 engineers, so someone is always available.
+Meera: And our data? Is it secure, and are you ISO certified?
+Rahul: Yes, we are ISO 27001 certified, and your data stays in our data centre. It runs on AWS, Azure and Google Cloud.
+Meera: Sounds good. I'd like to take this to my director.
+Rahul: Perfect. I will send the proposal by Friday, and let's book a call with your director and IT next Wednesday at 11 AM. I'll send the invite today and share the agenda.
+Meera: Okay, Wednesday at 11 works.

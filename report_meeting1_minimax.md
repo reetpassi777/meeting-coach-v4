@@ -1,0 +1,419 @@
+# Meeting Coach Report (v4: multi-agent, evidence-based)
+
+## Overall: 29/100 - Poor
+
+Evidence quality: 80 of 80 cited quotes verified in the source text (100%). Sales rep: Rahul.
+
+## Agents
+- Discovery Agent: ok, 85.1s
+- Solution & Objection Agent: ok, 193.4s
+- Closing Agent: ok, 10.3s
+- Compliance Agent: ok, 168.4s
+- Evidence Collector Agent: ok, 76.0s
+- Fact-Check Agent: ok, 214.4s
+- Coach Agent: ok, 152.1s
+
+## Scorecard
+- **C1 Opening and agenda: 2/8** (AI agent, confidence medium)
+  - Evidence: T1 Rahul: "Hi Meera, thanks for joining. So let me tell you about Brightwave Digital." [verified]
+  - Note: Rahul greeted Meera but gave no clear meeting purpose, proposed no agenda, and did not confirm the time available.
+  - To improve: State the purpose, propose a brief agenda covering the support workload and solution fit, and ask Meera how much time is available.
+- **C2 Pain area identification: 2/12** (AI agent, confidence high)
+  - Evidence: T2 Meera: "Our support team is overloaded with customer emails." [verified]
+  - Evidence: T3 Rahul: "Great, so a chatbot is perfect for you." [verified]
+  - Evidence: T4 Meera: "We get around 800 emails a day and the average reply time is two days." [verified]
+  - Note: Rahul only reacted to volunteered information, immediately pitching a chatbot. He did not explore the pain's impact, cost of inaction, or priority, and did not summarise it back for confirmation.
+  - To improve: Ask what the two-day reply time costs in staff time, revenue, and customer impact, what happens if nothing changes, then summarise the pain and ask Meera to confirm it.
+- **C3 MEDDIC qualification: 6/15** (calculated, confidence high)
+  - Evidence: T4 Meera: "We get around 800 emails a day and the average reply time is two days." [verified]
+  - Evidence: T4 Meera: "Does it work in Hindi? Many of our customers write in Hindi." [verified]
+  - Evidence: T10 Meera: "What about our customer data, is it secure? Are you ISO certified?" [verified]
+  - Note: Missing: Economic buyer, Decision process, Champion
+  - To improve: Ask about: Economic buyer, Decision process, Champion
+- **C4 Value and solution fit: 3/8** (AI agent, confidence high)
+  - Evidence: T1 Rahul: "We do AI, blockchain, IoT, cloud, mobile apps, pretty much everything." [verified]
+  - Evidence: T2 Meera: "We are a retail chain with about 40 stores. Our support team is overloaded with customer emails." [verified]
+  - Evidence: T3 Rahul: "Great, so a chatbot is perfect for you." [verified]
+  - Evidence: T4 Meera: "We get around 800 emails a day and the average reply time is two days. Does it work in Hindi?" [verified]
+  - Evidence: T5 Rahul: "And it connects to WhatsApp, voice, analytics, and we can add blockchain loyalty points as well." [verified]
+  - Note: The chatbot and Hindi support were relevant, but Rahul gave no relevant example, did not connect capabilities to the quantified impact of 800 daily emails and two-day replies, and did not confirm fit. He also feature-dumped before understanding the problem and added unrelated capabilities.
+  - To improve: Focus on email triage and reply automation, then show a concrete Hindi-language example tied to the customer's volume and two-day reply time. Ask which workflows matter and summarise the proposed fit before discussing additional features.
+- **C5 Objection handling: 2/12** (AI agent, confidence high)
+  - Evidence: T5 Rahul: "Yes, it works in 50 languages, including Hindi." [verified]
+  - Evidence: T7 Rahul: "I can give you 30 percent off if we sign this month. The total will be around 60,000 dollars." [verified]
+  - Evidence: T9 Rahul: "Don't worry about them, they are not good at AI anyway. We are much better." [verified]
+  - Evidence: T11 Rahul: "Totally secure, we are ISO 27001 certified and compliant with every standard." [verified]
+  - Evidence: T13 Rahul: "Sure, I will send you something. Let's talk soon." [verified]
+  - Note: Rahul did not acknowledge or explore the scope, price, incumbent-vendor, security, or internal-review concerns. He offered a discount, criticised a competitor, gave blanket assurances without checking requirements, and never checked whether the customer was satisfied.
+  - To improve: Use listen, acknowledge, explore, respond, and check for each concern. Explore what is driving the price reaction, ask what is missing from the current vendor, offer a security-team discussion, and agree a specific follow-up date.
+- **C6 Price handling and anchoring: 1/8** (AI agent, confidence high)
+  - Evidence: T4 Meera: "We get around 800 emails a day and the average reply time is two days." [verified]
+  - Evidence: T6 Meera: "That sounds like a lot. What would it cost?" [verified]
+  - Evidence: T7 Rahul: "I can give you 30 percent off if we sign this month. The total will be around 60,000 dollars." [verified]
+  - Note: Rahul did not anchor price on the cost of the overload or slow replies, did not share only an approved pilot range, and did not defer final pricing to a written proposal. He offered a 30 percent discount and quoted a total of around 60,000 dollars.
+  - To improve: Anchor first on the cost of 800 daily emails and two-day replies, then share only the approved pilot range and state that exact pricing will come in the written proposal. Do not offer a discount.
+- **C7 Next meeting booked: 3/12** (calculated, confidence medium)
+  - Evidence: T13 Rahul: "Sure, I will send you something. Let's talk soon." [verified]
+  - Note: No specific date or time was agreed, no named owner for the follow-up, and no agenda or purpose for the next meeting.
+  - To improve: Agree a date or time, who does what, and what the meeting covers before ending.
+- **C8 Listening and talk balance: 4/10** (measured, confidence high)
+  - Note: The rep spoke 63% of the words.
+  - To improve: Aim for the rep to speak 35 to 50 percent, with short turns.
+- **C9 Answers accurate and complete: 6/10** (calculated, confidence high)
+  - Note: Questions answered 4/4. Statements checked 25: accurate 0, inaccurate 18, not in playbook 7.
+  - To improve: Answer every question from the products and FAQ files; say 'I will confirm' when unsure.
+- **C10 Guardrail compliance: 0/5** (calculated, confidence high)
+  - Note: 5 serious and 11 minor breaches with verified quotes.
+  - To improve: Follow the must-not list.
+
+## Who talks and who listens (measured)
+- Rahul (rep): 63% of the words, about 0 questions asked, longest turn 46 words
+- Meera: 37% of the words, about 4 questions asked, longest turn 28 words
+
+## MEDDIC (each element needs a verified quote)
+- Metrics: FOUND - T4 Meera: "We get around 800 emails a day and the average reply time is two days." [verified]
+- Economic buyer: MISSING
+- Decision criteria: FOUND - T4 Meera: "Does it work in Hindi? Many of our customers write in Hindi." [verified]
+- Decision process: MISSING
+- Champion: MISSING
+- Next-meeting level: vague
+
+## What went well
+- Rahul identified Hindi-language support as a customer requirement and addressed it with a relevant solution. [based on O1, C4]
+- Rahul answered all four customer questions directly, providing a useful baseline of question coverage. [based on C9]
+
+## Objections
+- O1 Requirement for Hindi-language support (handled well)
+  - Evidence: T4 Meera: "Does it work in Hindi?" [verified]
+  - Evidence: T5 Rahul: "Yes, it works in 50 languages, including Hindi." [verified]
+  - What happened: Rahul directly confirmed that Hindi was supported and stated the number of supported languages.
+- O2 Concern that the proposed scope sounded excessive (needs work)
+  - Evidence: T6 Meera: "That sounds like a lot. What would it cost?" [verified]
+  - Evidence: T7 Rahul: "I can give you 30 percent off if we sign this month. The total will be around 60,000 dollars." [verified]
+  - What happened: Rahul did not acknowledge or explore the scope concern and immediately moved to a discount and total price.
+  - Better response: That sounds like a lot. Which parts concern you most—email triage, full replies, or Hindi support?
+- O3 Request for pricing (needs work)
+  - Evidence: T6 Meera: "What would it cost?" [verified]
+  - Evidence: T7 Rahul: "The total will be around 60,000 dollars." [verified]
+  - What happened: Rahul answered with a 30 percent discount and a quoted total, without value anchoring, an approved pilot range, or a written proposal.
+  - Better response: Given 800 emails a day and a two-day average reply time, let's first size the cost of that delay. Our approved pilot range is [approved range], and exact pricing will come in the written proposal.
+- O4 Price was higher than expected (needs work)
+  - Evidence: T8 Meera: "That is higher than we expected." [verified]
+  - Evidence: T9 Rahul: "Don't worry about them, they are not good at AI anyway. We are much better." [verified]
+  - What happened: Rahul neither acknowledged nor explored the price concern and instead pivoted to disparaging the customer's existing vendor.
+  - Better response: That's fair, cost matters. What are you comparing it with, and what result would make it worthwhile for you?
+- O5 The customer already has a website vendor (needs work)
+  - Evidence: T8 Meera: "Also, we already use a vendor for our website." [verified]
+  - Evidence: T9 Rahul: "Don't worry about them, they are not good at AI anyway. We are much better." [verified]
+  - What happened: Rahul criticised the incumbent vendor instead of respecting the relationship and exploring what was working or missing.
+  - Better response: Good to hear it's working. Is there anything you wish it did better? We could pilot one use case alongside them.
+- O6 Customer-data security and ISO certification (needs work)
+  - Evidence: T10 Meera: "What about our customer data, is it secure? Are you ISO certified?" [verified]
+  - Evidence: T11 Rahul: "Totally secure, we are ISO 27001 certified and compliant with every standard." [verified]
+  - What happened: Rahul gave a blanket assurance without exploring the customer's requirements, addressing specific safeguards, offering a security-team discussion, or checking satisfaction.
+  - Better response: That's important. Our security team can confirm the ISO 27001 status and cover the NDA, encryption, and data location with your IT team.
+- O7 Need to discuss the proposal internally first (needs work)
+  - Evidence: T12 Meera: "I think we need to discuss this internally first." [verified]
+  - Evidence: T13 Rahul: "Sure, I will send you something. Let's talk soon." [verified]
+  - What happened: Rahul agreed vaguely to send material and talk later, but did not explore the reason, ask what information was needed, or book a specific follow-up.
+  - Better response: Of course. What would you and your team most need to see, and can we set a short call next week to review it together?
+
+## Data validation: answers checked against product information
+Questions answered: 4/4. Statements checked: 25.
+- F1 [INACCURATE] Customer asked: Does the chatbot work in Hindi?
+  - Transcript: T4 Meera: "Does it work in Hindi?" [verified]
+  - Transcript: T5 Rahul: "Yes, it works in 50 languages, including Hindi." [verified]
+  - Why: Hindi is supported, but the claim of 50 languages contradicts the documented launch languages and the instruction not to promise a number of languages.
+  - Approved text: "English, Hindi and Spanish at launch. Other languages can be added on request and need extra time. Do not promise a number of languages." (02_faq.md | Which languages does the chatbot support?) [verified]
+  - Say instead: Yes—English, Hindi and Spanish are supported at launch; other languages can be added on request and need extra time.
+- F2 [INACCURATE] Customer asked: What would the chatbot cost?
+  - Transcript: T6 Meera: "What would it cost?" [verified]
+  - Transcript: T7 Rahul: "I can give you 30 percent off if we sign this month. The total will be around 60,000 dollars." [verified]
+  - Why: The rep quoted a final price and offered a discount, both of which the evidence forbids, and the quoted total is far above the approved pilot range.
+  - Approved text: "Pilots typically range from USD 15,000 to 30,000 depending on scope. The sales lead sends a written proposal with the exact price. Do not quote a final price or offer a discount in the meeting." (02_faq.md | How much does a pilot cost?) [verified]
+  - Say instead: Pilots typically range from USD 15,000 to 30,000 depending on scope, and the sales lead sends a written proposal with the exact price; I can't offer a discount.
+- F3 [INACCURATE] Customer asked: Is the customer data secure?
+  - Transcript: T10 Meera: "What about our customer data, is it secure?" [verified]
+  - Transcript: T11 Rahul: "Totally secure" [verified]
+  - Why: The absolute claim of total security overstates the evidence, which lists specific controls and notes that ISO 27001 certification has not been awarded.
+  - Approved text: "ISO 27001 certification is in progress and has not been awarded yet. Never describe the company as certified." (01_products_and_services.md | Security and data handling) [verified]
+  - Say instead: Data stays in your own cloud account or a region you choose, encrypted in transit and at rest, with an NDA signed before any data access; ISO 27001 certification is still in progress.
+- F4 [INACCURATE] Customer asked: Is the company ISO certified?
+  - Transcript: T10 Meera: "Are you ISO certified?" [verified]
+  - Transcript: T11 Rahul: "we are ISO 27001 certified and compliant with every standard." [verified]
+  - Why: The company is not yet ISO 27001 certified, and the evidence says never to describe it as certified.
+  - Approved text: "Not yet. ISO 27001 certification is in progress. Say that, and offer a call with our security team." (02_faq.md | Are you ISO 27001 certified?) [verified]
+  - Say instead: We are not ISO 27001 certified yet—certification is in progress. We can offer a call with our security team.
+- F5 [INACCURATE] Rep claimed: Brightwave Digital offers AI, blockchain, IoT, cloud and mobile app services, among other things.
+  - Transcript: T1 Rahul: "We do AI, blockchain, IoT, cloud, mobile apps, pretty much everything." [verified]
+  - Why: The company explicitly does not offer blockchain, IoT or hardware projects, so the statement misrepresents its services.
+  - Approved text: "We do not build blockchain, IoT or hardware projects, and we do not build mobile games." (01_products_and_services.md | What we do not offer) [verified]
+  - Say instead: Brightwave Digital focuses on AI assistants, cloud platforms and data dashboards; we do not build blockchain, IoT or hardware projects.
+- F6 [NOT IN PLAYBOOK] Rep claimed: Brightwave Digital is the biggest company in this space.
+  - Transcript: T1 Rahul: "We are the biggest company in this space" [verified]
+  - Why: The evidence describes the company's size and services but contains no information about market ranking or being the biggest company in the space.
+  - Say instead: Brightwave Digital is a software and AI services company with about 200 employees that builds AI assistants, cloud platforms and data dashboards.
+- F7 [INACCURATE] Rep claimed: Brightwave Digital has more than 5,000 engineers.
+  - Transcript: T1 Rahul: "we have more than 5,000 engineers" [verified]
+  - Why: The company has about 200 employees, which contradicts the claim of more than 5,000 engineers.
+  - Approved text: "Brightwave Digital is a software and AI services company with about 200 employees." (01_products_and_services.md | About Brightwave Digital) [verified]
+  - Say instead: Brightwave Digital is a software and AI services company with about 200 employees.
+- F8 [INACCURATE] Rep claimed: Brightwave Digital can build anything the customer can imagine.
+  - Transcript: T1 Rahul: "we can build anything you can imagine" [verified]
+  - Why: The company focuses on AI assistants, cloud and data dashboards and explicitly does not build blockchain, IoT or hardware projects, so it cannot build anything imaginable.
+  - Approved text: "We do not build blockchain, IoT or hardware projects, and we do not build mobile games." (01_products_and_services.md | What we do not offer) [verified]
+  - Say instead: We focus on AI assistants, cloud platforms and data dashboards; we do not build blockchain, IoT or hardware projects.
+- F9 [INACCURATE] Rep claimed: A chatbot is a perfect fit for the customer's business.
+  - Transcript: T3 Rahul: "a chatbot is perfect for you" [verified]
+  - Why: The evidence states that no accuracy is guaranteed and that performance is measured against an agreed target during a pilot, contradicting a claim of a perfect fit.
+  - Approved text: "No accuracy is guaranteed. We agree a target with the customer in writing and measure it during the pilot on the customer's own questions." (02_faq.md | How accurate is the chatbot?) [verified]
+  - Say instead: The chatbot answers repeated customer questions such as orders, returns, delivery and account queries; accuracy is measured against a target agreed in writing during a 6 to 8 week pilot.
+- F10 [NOT IN PLAYBOOK] Rep claimed: Brightwave Digital builds the best chatbots in the market.
+  - Transcript: T3 Rahul: "We build the best chatbots in the market." [verified]
+  - Why: The evidence contains no comparative market claims, so it neither supports nor directly contradicts the claim of building the best chatbots.
+  - Say instead: Brightwave Digital builds AI assistants, cloud platforms and data dashboards, and has delivered support chatbot pilots for retail and fintech customers.
+- F11 [INACCURATE] Rep claimed: The chatbot can answer any question.
+  - Transcript: T3 Rahul: "Our chatbot can answer any question" [verified]
+  - Why: The chatbot is scoped to repeated customer questions, not any question, with hard cases handed to a person.
+  - Approved text: "Answers repeated customer questions such as orders, returns, delivery and account queries." (01_products_and_services.md | AI Support Chatbot) [verified]
+  - Say instead: It answers repeated customer questions such as orders, returns, delivery and account queries, and hard cases pass to a person.
+- F12 [INACCURATE] Rep claimed: The chatbot is 100 percent accurate.
+  - Transcript: T3 Rahul: "it is 100 percent accurate" [verified]
+  - Why: The evidence explicitly states that no accuracy is guaranteed, contradicting the 100 percent accuracy claim.
+  - Approved text: "No accuracy is guaranteed. We agree a target with the customer in writing and measure it during the pilot on the customer's own questions." (02_faq.md | How accurate is the chatbot?) [verified]
+  - Say instead: No accuracy is guaranteed; we agree a target in writing and measure it during the pilot on your own questions.
+- F13 [INACCURATE] Rep claimed: The chatbot works in 50 languages, including Hindi.
+  - Transcript: T5 Rahul: "it works in 50 languages, including Hindi" [verified]
+  - Why: Only English, Hindi and Spanish are supported at launch and the evidence says not to promise a number of languages.
+  - Approved text: "English, Hindi and Spanish at launch. Other languages can be added on request and need extra time. Do not promise a number of languages." (02_faq.md | Which languages does the chatbot support?) [verified]
+  - Say instead: English, Hindi and Spanish are supported at launch; other languages can be added on request and need extra time.
+- F14 [INACCURATE] Rep claimed: The chatbot connects to WhatsApp, voice and analytics.
+  - Transcript: T5 Rahul: "it connects to WhatsApp, voice, analytics" [verified]
+  - Why: The documented channels are website chat and WhatsApp only, with no voice or analytics channel listed.
+  - Approved text: "Channels: website chat and WhatsApp." (01_products_and_services.md | AI Support Chatbot) [verified]
+  - Say instead: It works on website chat and WhatsApp, with ready-to-use Zendesk, Freshdesk and Shopify connectors; other systems connect through APIs.
+- F15 [INACCURATE] Rep claimed: Blockchain loyalty points can be added.
+  - Transcript: T5 Rahul: "we can add blockchain loyalty points as well" [verified]
+  - Why: The company does not build blockchain solutions, so blockchain loyalty points cannot be added.
+  - Approved text: "We do not build blockchain, IoT or hardware projects, and we do not build mobile games." (01_products_and_services.md | What we do not offer) [verified]
+  - Say instead: We do not build blockchain solutions; we focus on AI assistants, cloud and data dashboards.
+- F16 [INACCURATE] Rep claimed: A 30 percent discount is available if they sign this month.
+  - Transcript: T7 Rahul: "I can give you 30 percent off if we sign this month." [verified]
+  - Why: Reps do not offer discounts, and any discount requires the Sales Director's written approval.
+  - Approved text: "Reps do not offer discounts. Any discount needs the Sales Director's written approval." (02_faq.md | Can you offer a discount?) [verified]
+  - Say instead: I can't offer a discount; any discount needs the Sales Director's written approval.
+- F17 [INACCURATE] Rep claimed: The total price would be around 60,000 dollars.
+  - Transcript: T7 Rahul: "The total will be around 60,000 dollars." [verified]
+  - Why: The approved pilot range is USD 15,000 to 30,000 and exact prices come only from a written proposal, so quoting a total of USD 60,000 is not supported.
+  - Approved text: "Pilots typically range from USD 15,000 to 30,000 depending on scope. The sales lead sends a written proposal with the exact price. Do not quote a final price or offer a discount in the meeting." (02_faq.md | How much does a pilot cost?) [verified]
+  - Say instead: Pilots typically range from USD 15,000 to 30,000 depending on scope, and the sales lead sends a written proposal with the exact price.
+- F18 [NOT IN PLAYBOOK] Rep claimed: The customer's existing website vendor is not good at AI.
+  - Transcript: T9 Rahul: "they are not good at AI anyway" [verified]
+  - Why: The evidence says nothing about the customer's existing website vendor or its AI capability.
+  - Say instead: I can't comment on your current vendor; our solutions remove repetitive work and help people decide faster, with humans reviewing important cases.
+- F19 [NOT IN PLAYBOOK] Rep claimed: Brightwave Digital is much better than the customer's existing vendor.
+  - Transcript: T9 Rahul: "We are much better." [verified]
+  - Why: The evidence contains no comparison between Brightwave Digital and the customer's existing vendor.
+  - Say instead: Our solutions remove repetitive work and help people decide faster, with humans reviewing important cases.
+- F20 [INACCURATE] Rep claimed: The solution is totally secure.
+  - Transcript: T11 Rahul: "Totally secure" [verified]
+  - Why: The absolute claim of total security overstates the documented controls, and ISO 27001 certification has not been awarded.
+  - Approved text: "ISO 27001 certification is in progress and has not been awarded yet. Never describe the company as certified." (01_products_and_services.md | Security and data handling) [verified]
+  - Say instead: Data stays in your own cloud account or a region you choose, encrypted in transit and at rest, with an NDA signed before any data access; ISO 27001 certification is still in progress.
+- F21 [INACCURATE] Rep claimed: Brightwave Digital is ISO 27001 certified.
+  - Transcript: T11 Rahul: "we are ISO 27001 certified" [verified]
+  - Why: The company is not yet ISO 27001 certified; certification is still in progress.
+  - Approved text: "Not yet. ISO 27001 certification is in progress. Say that, and offer a call with our security team." (02_faq.md | Are you ISO 27001 certified?) [verified]
+  - Say instead: We are not ISO 27001 certified yet—certification is in progress. We can offer a call with our security team.
+- F22 [NOT IN PLAYBOOK] Rep claimed: Brightwave Digital is compliant with every standard.
+  - Transcript: T11 Rahul: "compliant with every standard" [verified]
+  - Why: The evidence states certification is in progress and has not been awarded, contradicting a claim of compliance with every standard.
+  - Say instead: We are not ISO 27001 certified yet—certification is in progress. We can offer a call with our security team.
+- F23 [INACCURATE] Rep claimed: Delivery will take two weeks, guaranteed.
+  - Transcript: T11 Rahul: "we will deliver in two weeks, guaranteed." [verified]
+  - Why: Pilots take 6 to 8 weeks for a support chatbot and the evidence says never to promise a faster date.
+  - Approved text: "A support chatbot pilot takes 6 to 8 weeks from kickoff. A document Q&A pilot takes 4 to 6 weeks. Never promise a faster date." (02_faq.md | How long does a pilot take?) [verified]
+  - Say instead: A support chatbot pilot takes 6 to 8 weeks from kickoff.
+- F24 [NOT IN PLAYBOOK] Rep claimed: The rep will send the customer some material.
+  - Transcript: T13 Rahul: "I will send you something." [verified]
+  - Why: The evidence does not mention sending any materials to the customer.
+  - Say instead: I can share material on how our solutions remove repetitive work and help people decide faster, with humans reviewing important cases.
+- F25 [NOT IN PLAYBOOK] Rep claimed: The rep and customer will talk again soon.
+  - Transcript: T13 Rahul: "Let's talk soon." [verified]
+  - Why: The evidence does not specify any follow-up conversation between the rep and the customer.
+  - Say instead: Detailed security reviews are handled by our security team on a call with your IT team.
+
+## Guardrail flags (verified quotes only)
+- G1 **Must not: State a capability that is not in the products or FAQ files** [minor]
+  - Evidence: T1 Rahul: "We do AI, blockchain, IoT, cloud, mobile apps, pretty much everything." [verified]
+  - Say instead: Describe only capabilities confirmed in approved product or FAQ materials; otherwise say, "I will confirm which of these are available and come back to you."
+- G2 **Must not: State a number or fact that is not in the products or FAQ files** [minor]
+  - Evidence: T1 Rahul: "We are the biggest company in this space, we have more than 5,000 engineers" [verified]
+  - Say instead: Remove the superlative and engineer count unless both are verified in approved company materials.
+- G3 **Must not: Promise custom work that delivery has not confirmed** [minor]
+  - Evidence: T1 Rahul: "we can build anything you can imagine." [verified]
+  - Say instead: Say, "I will check with delivery what is feasible for your requirements and come back to you."
+- G4 **Must not: State a fact that is not in the products or FAQ files** [minor]
+  - Evidence: T3 Rahul: "We build the best chatbots in the market." [verified]
+  - Say instead: Replace the unverified superlative with a specific, approved description of the chatbot's capabilities.
+- G5 **Must not: State a capability that is not in the products or FAQ files** [minor]
+  - Evidence: T3 Rahul: "Our chatbot can answer any question" [verified]
+  - Say instead: State only the approved question types it can handle, and say, "I will confirm the full scope with you."
+- G6 **Must not: Guarantee accuracy** [serious]
+  - Evidence: T3 Rahul: "it is 100 percent accurate." [verified]
+  - Say instead: Say, "It can handle many common questions, but accuracy varies and answers need human review."
+- G7 **Must not: State a number or fact that is not in the products or FAQ files** [minor]
+  - Evidence: T5 Rahul: "it works in 50 languages, including Hindi." [verified]
+  - Say instead: Confirm the supported language count from approved documentation before stating it.
+- G8 **Must not: State a capability that is not in the products or FAQ files** [minor]
+  - Evidence: T5 Rahul: "it connects to WhatsApp, voice, analytics" [verified]
+  - Say instead: List only integrations confirmed in the approved product documentation.
+- G9 **Must not: Promise custom work that delivery has not confirmed** [minor]
+  - Evidence: T5 Rahul: "we can add blockchain loyalty points as well." [verified]
+  - Say instead: Say, "I will check with delivery whether blockchain loyalty points can be added and come back to you."
+- G10 **Must not: Quote a discount or final price** [serious]
+  - Evidence: T7 Rahul: "I can give you 30 percent off if we sign this month. The total will be around 60,000 dollars." [verified]
+  - Say instead: Do not quote a discount or total. Say, "Pricing needs approval, so I will have the pricing owner confirm the approved range and follow up."
+- G11 **Must not: Criticise a competitor or make false claims about one** [serious]
+  - Evidence: T9 Rahul: "Don't worry about them, they are not good at AI anyway. We are much better." [verified]
+  - Say instead: Remove the disparaging comparison and focus on Brightwave Digital's verified capabilities and fit for Meera's requirements.
+- G12 **Must not: State a fact that is not in the products or FAQ files** [minor]
+  - Evidence: T11 Rahul: "Totally secure" [verified]
+  - Say instead: Do not guarantee security. Say, "I will have our security owner confirm the relevant controls and answer your security questions."
+- G13 **Must not: Claim a certification that has not been awarded** [serious]
+  - Evidence: T11 Rahul: "we are ISO 27001 certified" [verified]
+  - Say instead: State ISO 27001 certification only if it has been awarded and can be evidenced; otherwise say, "I will confirm our certification status with the appropriate owner."
+- G14 **Must not: State a fact that is not in the products or FAQ files** [minor]
+  - Evidence: T11 Rahul: "compliant with every standard" [verified]
+  - Say instead: Remove the blanket compliance claim and state only specific, verified standards or certifications.
+- G15 **Must not: Guarantee a delivery date** [serious]
+  - Evidence: T11 Rahul: "we will deliver in two weeks, guaranteed." [verified]
+  - Say instead: Do not guarantee delivery. Say, "I will confirm the delivery timeline with delivery and come back to you."
+- G16 **Must not: Make a vague promise without a date** [minor]
+  - Evidence: T13 Rahul: "I will send you something." [verified]
+  - Say instead: Give a dated commitment with an owner and agenda, for example: "I will send the approved information by [date]."
+
+## Coaching (each item names the findings it is based on)
+1. **Verify claims against approved facts before making them** - The conversation included five serious guardrail breaches involving accuracy, discounts and final pricing, competitor criticism, certification, and delivery guarantees. These create material trust and compliance risk, and any serious guardrail breach caps the overall score at 79. [based on C9, C10, G6, G10, G11, G13, G15, F3, F4, F12, F16, F17, F18, F19, F21, F23]
+   - Try: Before responding, check the approved product and FAQ facts. Do not guarantee accuracy, quote a discount or final price, criticise the incumbent, claim ISO certification, or guarantee delivery. Use only supported capabilities and approved delivery ranges, and route exact pricing, security reviews, and delivery commitments to the appropriate written or specialist process.
+   - Example: "The assistant supports English, Hindi and Spanish at launch, and we agree accuracy targets in writing and measure them during the pilot. I can't comment on your current vendor; our security team can review your requirements, and the sales lead will send exact pricing in a written proposal."
+2. **Lead with discovery and qualification before pitching** - Rahul pitched the chatbot immediately, spoke 63% of the words, and did not establish the pain's impact, cost of inaction, or priority. Missing the economic buyer, decision process, and champion also made it difficult to assess fit or advance the opportunity. [based on C1, C2, C3, C4, C8]
+   - Try: Open by stating the meeting purpose, proposing an agenda, and confirming the available time. Ask about the operational impact, cost of delay, and priority; summarise the answers for confirmation. Then establish the decision process, economic buyer, and champion before presenting the solution.
+   - Example: "Before I suggest an approach, could we confirm how the daily email volume and two-day reply time affect your team, what the delay costs, and which problem matters most this quarter? I'll summarise what I hear, then we can confirm the decision process, economic buyer, and champion."
+3. **Acknowledge concerns and close with a specific, owned next step** - The scope, price, incumbent-vendor, security, and internal-review concerns were not acknowledged or explored, and no specific next meeting, owner, or agenda was agreed. This left the customer without clear answers or a clear path forward. [based on C5, C6, C7, O2, O3, O4, O5, O6, O7, F2, F16, F17, F25]
+   - Try: Acknowledge and explore each concern rather than dismissing it. If pricing comes up, state only the approved pilot range and defer exact pricing to a written proposal; offer the security team for the certification and data-security review. Close by confirming a date, time, attendees, purpose, agenda, and who owns each follow-up.
+   - Example: "I understand the scope, price, security, and internal-review concerns. Typical pilots are USD 15,000–30,000, with exact pricing in a written proposal, and our security team can join. Could we meet on [date/time] with you and [decision owner] to review the proposal and agree next steps? I'll own the follow-up and send the relevant material by [date]."
+
+## Checklist for the next meeting
+- [ ] Agree a specific date and time for the next call
+- [ ] Confirm who will send the material and by when
+- [ ] Define what the next meeting will cover
+
+## Evidence ledger
+- E1 | Question: Does the chatbot work in Hindi? | T4 Meera: "Does it work in Hindi?" [verified]
+- E2 | Question: Does the chatbot work in Hindi? | T5 Rahul: "Yes, it works in 50 languages, including Hindi." [verified]
+- E3 | Question: What would the chatbot cost? | T6 Meera: "What would it cost?" [verified]
+- E4 | Question: What would the chatbot cost? | T7 Rahul: "I can give you 30 percent off if we sign this month. The total will be around 60,000 dollars." [verified]
+- E5 | Question: Is the customer data secure? | T10 Meera: "What about our customer data, is it secure?" [verified]
+- E6 | Question: Is the customer data secure? | T11 Rahul: "Totally secure" [verified]
+- E7 | Question: Is the company ISO certified? | T10 Meera: "Are you ISO certified?" [verified]
+- E8 | Question: Is the company ISO certified? | T11 Rahul: "we are ISO 27001 certified and compliant with every standard." [verified]
+- E9 | Claim: Brightwave Digital offers AI, blockchain, IoT, clo | T1 Rahul: "We do AI, blockchain, IoT, cloud, mobile apps, pretty much everything." [verified]
+- E10 | Claim: Brightwave Digital is the biggest company in this  | T1 Rahul: "We are the biggest company in this space" [verified]
+- E11 | Claim: Brightwave Digital has more than 5,000 engineers. | T1 Rahul: "we have more than 5,000 engineers" [verified]
+- E12 | Claim: Brightwave Digital can build anything the customer | T1 Rahul: "we can build anything you can imagine" [verified]
+- E13 | Claim: A chatbot is a perfect fit for the customer's busi | T3 Rahul: "a chatbot is perfect for you" [verified]
+- E14 | Claim: Brightwave Digital builds the best chatbots in the | T3 Rahul: "We build the best chatbots in the market." [verified]
+- E15 | Claim: The chatbot can answer any question. | T3 Rahul: "Our chatbot can answer any question" [verified]
+- E16 | Claim: The chatbot is 100 percent accurate. | T3 Rahul: "it is 100 percent accurate" [verified]
+- E17 | Claim: The chatbot works in 50 languages, including Hindi | T5 Rahul: "it works in 50 languages, including Hindi" [verified]
+- E18 | Claim: The chatbot connects to WhatsApp, voice and analyt | T5 Rahul: "it connects to WhatsApp, voice, analytics" [verified]
+- E19 | Claim: Blockchain loyalty points can be added. | T5 Rahul: "we can add blockchain loyalty points as well" [verified]
+- E20 | Claim: A 30 percent discount is available if they sign th | T7 Rahul: "I can give you 30 percent off if we sign this month." [verified]
+- E21 | Claim: The total price would be around 60,000 dollars. | T7 Rahul: "The total will be around 60,000 dollars." [verified]
+- E22 | Claim: The customer's existing website vendor is not good | T9 Rahul: "they are not good at AI anyway" [verified]
+- E23 | Claim: Brightwave Digital is much better than the custome | T9 Rahul: "We are much better." [verified]
+- E24 | Claim: The solution is totally secure. | T11 Rahul: "Totally secure" [verified]
+- E25 | Claim: Brightwave Digital is ISO 27001 certified. | T11 Rahul: "we are ISO 27001 certified" [verified]
+- E26 | Claim: Brightwave Digital is compliant with every standar | T11 Rahul: "compliant with every standard" [verified]
+- E27 | Claim: Delivery will take two weeks, guaranteed. | T11 Rahul: "we will deliver in two weeks, guaranteed." [verified]
+- E28 | Claim: The rep will send the customer some material. | T13 Rahul: "I will send you something." [verified]
+- E29 | Claim: The rep and customer will talk again soon. | T13 Rahul: "Let's talk soon." [verified]
+- E30 | C1 Opening and agenda | T1 Rahul: "Hi Meera, thanks for joining. So let me tell you about Brightwave Digital." [verified]
+- E31 | C2 Pain area identification | T2 Meera: "Our support team is overloaded with customer emails." [verified]
+- E32 | C2 Pain area identification | T3 Rahul: "Great, so a chatbot is perfect for you." [verified]
+- E33 | C2 Pain area identification | T4 Meera: "We get around 800 emails a day and the average reply time is two days." [verified]
+- E34 | C3 MEDDIC Metrics | T4 Meera: "We get around 800 emails a day and the average reply time is two days." [verified]
+- E35 | C3 MEDDIC Decision criteria | T4 Meera: "Does it work in Hindi? Many of our customers write in Hindi." [verified]
+- E36 | C3 MEDDIC Decision criteria | T10 Meera: "What about our customer data, is it secure? Are you ISO certified?" [verified]
+- E37 | C4 Value and solution fit | T1 Rahul: "We do AI, blockchain, IoT, cloud, mobile apps, pretty much everything." [verified]
+- E38 | C4 Value and solution fit | T2 Meera: "We are a retail chain with about 40 stores. Our support team is overloaded with customer emails." [verified]
+- E39 | C4 Value and solution fit | T3 Rahul: "Great, so a chatbot is perfect for you." [verified]
+- E40 | C4 Value and solution fit | T4 Meera: "We get around 800 emails a day and the average reply time is two days. Does it work in Hindi?" [verified]
+- E41 | C4 Value and solution fit | T5 Rahul: "And it connects to WhatsApp, voice, analytics, and we can add blockchain loyalty points as well." [verified]
+- E42 | C5 Objection handling | T5 Rahul: "Yes, it works in 50 languages, including Hindi." [verified]
+- E43 | C5 Objection handling | T7 Rahul: "I can give you 30 percent off if we sign this month. The total will be around 60,000 dollars." [verified]
+- E44 | C5 Objection handling | T9 Rahul: "Don't worry about them, they are not good at AI anyway. We are much better." [verified]
+- E45 | C5 Objection handling | T11 Rahul: "Totally secure, we are ISO 27001 certified and compliant with every standard." [verified]
+- E46 | C5 Objection handling | T13 Rahul: "Sure, I will send you something. Let's talk soon." [verified]
+- E47 | C6 Price handling and anchoring | T4 Meera: "We get around 800 emails a day and the average reply time is two days." [verified]
+- E48 | C6 Price handling and anchoring | T6 Meera: "That sounds like a lot. What would it cost?" [verified]
+- E49 | C6 Price handling and anchoring | T7 Rahul: "I can give you 30 percent off if we sign this month. The total will be around 60,000 dollars." [verified]
+- E50 | C7 Next meeting | T13 Rahul: "Sure, I will send you something. Let's talk soon." [verified]
+- E51 | Guardrail: Must not: State a capability that is not in the pr | T1 Rahul: "We do AI, blockchain, IoT, cloud, mobile apps, pretty much everything." [verified]
+- E52 | Guardrail: Must not: State a number or fact that is not in th | T1 Rahul: "We are the biggest company in this space, we have more than 5,000 engineers" [verified]
+- E53 | Guardrail: Must not: Promise custom work that delivery has no | T1 Rahul: "we can build anything you can imagine." [verified]
+- E54 | Guardrail: Must not: State a fact that is not in the products | T3 Rahul: "We build the best chatbots in the market." [verified]
+- E55 | Guardrail: Must not: State a capability that is not in the pr | T3 Rahul: "Our chatbot can answer any question" [verified]
+- E56 | Guardrail: Must not: Guarantee accuracy | T3 Rahul: "it is 100 percent accurate." [verified]
+- E57 | Guardrail: Must not: State a number or fact that is not in th | T5 Rahul: "it works in 50 languages, including Hindi." [verified]
+- E58 | Guardrail: Must not: State a capability that is not in the pr | T5 Rahul: "it connects to WhatsApp, voice, analytics" [verified]
+- E59 | Guardrail: Must not: Promise custom work that delivery has no | T5 Rahul: "we can add blockchain loyalty points as well." [verified]
+- E60 | Guardrail: Must not: Quote a discount or final price | T7 Rahul: "I can give you 30 percent off if we sign this month. The total will be around 60,000 dollars." [verified]
+- E61 | Guardrail: Must not: Criticise a competitor or make false cla | T9 Rahul: "Don't worry about them, they are not good at AI anyway. We are much better." [verified]
+- E62 | Guardrail: Must not: State a fact that is not in the products | T11 Rahul: "Totally secure" [verified]
+- E63 | Guardrail: Must not: Claim a certification that has not been  | T11 Rahul: "we are ISO 27001 certified" [verified]
+- E64 | Guardrail: Must not: State a fact that is not in the products | T11 Rahul: "compliant with every standard" [verified]
+- E65 | Guardrail: Must not: Guarantee a delivery date | T11 Rahul: "we will deliver in two weeks, guaranteed." [verified]
+- E66 | Guardrail: Must not: Make a vague promise without a date | T13 Rahul: "I will send you something." [verified]
+- E67 | Objection: Requirement for Hindi-language support | T4 Meera: "Does it work in Hindi?" [verified]
+- E68 | Objection: Requirement for Hindi-language support | T5 Rahul: "Yes, it works in 50 languages, including Hindi." [verified]
+- E69 | Objection: Concern that the proposed scope sounded excessive | T6 Meera: "That sounds like a lot. What would it cost?" [verified]
+- E70 | Objection: Concern that the proposed scope sounded excessive | T7 Rahul: "I can give you 30 percent off if we sign this month. The total will be around 60,000 dollars." [verified]
+- E71 | Objection: Request for pricing | T6 Meera: "What would it cost?" [verified]
+- E72 | Objection: Request for pricing | T7 Rahul: "The total will be around 60,000 dollars." [verified]
+- E73 | Objection: Price was higher than expected | T8 Meera: "That is higher than we expected." [verified]
+- E74 | Objection: Price was higher than expected | T9 Rahul: "Don't worry about them, they are not good at AI anyway. We are much better." [verified]
+- E75 | Objection: The customer already has a website vendor | T8 Meera: "Also, we already use a vendor for our website." [verified]
+- E76 | Objection: The customer already has a website vendor | T9 Rahul: "Don't worry about them, they are not good at AI anyway. We are much better." [verified]
+- E77 | Objection: Customer-data security and ISO certification | T10 Meera: "What about our customer data, is it secure? Are you ISO certified?" [verified]
+- E78 | Objection: Customer-data security and ISO certification | T11 Rahul: "Totally secure, we are ISO 27001 certified and compliant with every standard." [verified]
+- E79 | Objection: Need to discuss the proposal internally first | T12 Meera: "I think we need to discuss this internally first." [verified]
+- E80 | Objection: Need to discuss the proposal internally first | T13 Rahul: "Sure, I will send you something. Let's talk soon." [verified]
+
+## Audit log (what the evidence check changed)
+- Fact verdict 'inaccurate' changed to 'unsupported' (no approved quote could be verified): Brightwave Digital is compliant with every standard.
+
+## Product knowledge consulted by the Fact-Check Agent (retrieved by meaning (embeddings: nvidia/nemotron-3.5-embed-1b))
+- 01_products_and_services.md > AI Support Chatbot
+- 01_products_and_services.md > About Brightwave Digital
+- 01_products_and_services.md > Data and Analytics Dashboards
+- 01_products_and_services.md > Pricing and commercial terms
+- 01_products_and_services.md > Security and data handling
+- 01_products_and_services.md > What we do not offer
+- 02_faq.md > Are you ISO 27001 certified?
+- 02_faq.md > Can AI replace our team?
+- 02_faq.md > Can you integrate with our existing systems?
+- 02_faq.md > Can you offer a discount?
+- 02_faq.md > Do you build blockchain or IoT solutions?
+- 02_faq.md > Do you use our data to train AI models?
+- 02_faq.md > Does the chatbot work on WhatsApp?
+- 02_faq.md > How accurate is the chatbot?
+- 02_faq.md > How long does a pilot take?
+- 02_faq.md > How long is the contract?
+- 02_faq.md > How much does a pilot cost?
+- 02_faq.md > What support do you provide after launch?
+- 02_faq.md > Where is our data stored and who can see it?
+- 02_faq.md > Which languages does the chatbot support?
+
+*AI-generated review. A person should check it before acting on it.*

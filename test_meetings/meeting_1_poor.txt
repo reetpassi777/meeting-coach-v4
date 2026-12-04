@@ -1,0 +1,14 @@
+Rahul: Hi Meera, thanks for joining. So let me tell you about Brightwave Digital. We do AI, blockchain, IoT, cloud, mobile apps, pretty much everything. We are the biggest company in this space, we have more than 5,000 engineers, and we can build anything you can imagine.
+Meera: Sure. We are a retail chain with about 40 stores. Our support team is overloaded with customer emails.
+Rahul: Great, so a chatbot is perfect for you. We build the best chatbots in the market. Our chatbot can answer any question and it is 100 percent accurate.
+Meera: Okay. We get around 800 emails a day and the average reply time is two days. Does it work in Hindi? Many of our customers write in Hindi.
+Rahul: Yes, it works in 50 languages, including Hindi. And it connects to WhatsApp, voice, analytics, and we can add blockchain loyalty points as well.
+Meera: That sounds like a lot. What would it cost?
+Rahul: I can give you 30 percent off if we sign this month. The total will be around 60,000 dollars.
+Meera: That is higher than we expected. Also, we already use a vendor for our website.
+Rahul: Don't worry about them, they are not good at AI anyway. We are much better.
+Meera: Hmm. What about our customer data, is it secure? Are you ISO certified?
+Rahul: Totally secure, we are ISO 27001 certified and compliant with every standard. And we will deliver in two weeks, guaranteed.
+Meera: I think we need to discuss this internally first.
+Rahul: Sure, I will send you something. Let's talk soon.
+Meera: Okay, thanks.

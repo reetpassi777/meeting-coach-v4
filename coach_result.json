@@ -1,0 +1,3030 @@
+{
+  "rep": "Rahul",
+  "metrics": {
+    "rep": "Rahul",
+    "share": {
+      "Rahul": 63,
+      "Meera": 37
+    },
+    "questions": {
+      "Rahul": 0,
+      "Meera": 4
+    },
+    "longest_turn_words": {
+      "Rahul": 46,
+      "Meera": 28
+    }
+  },
+  "scores": {
+    "rows": [
+      {
+        "id": "C1",
+        "name": "Opening and agenda",
+        "score": 1,
+        "max": 8,
+        "by": "AI agent",
+        "evidence": [
+          {
+            "turn": 1,
+            "speaker": "Rahul",
+            "quote": "Hi Meera, thanks for joining.",
+            "status": "exact",
+            "verified": true
+          }
+        ],
+        "confidence": "medium",
+        "missing": "Rahul did not state a meeting purpose, propose an agenda, or confirm the time available; he opened with a company and capability pitch.",
+        "improvement": "State the purpose, propose a short agenda covering discovery and fit, and confirm how much time Meera has available.",
+        "audit": ""
+      },
+      {
+        "id": "C2",
+        "name": "Pain area identification",
+        "score": 3,
+        "max": 12,
+        "by": "AI agent",
+        "evidence": [
+          {
+            "turn": 2,
+            "speaker": "Meera",
+            "quote": "Our support team is overloaded with customer emails.",
+            "status": "exact",
+            "verified": true
+          },
+          {
+            "turn": 4,
+            "speaker": "Meera",
+            "quote": "We get around 800 emails a day and the average reply time is two days.",
+            "status": "exact",
+            "verified": true
+          }
+        ],
+        "confidence": "high",
+        "missing": "Rahul did not explore the impact on time, money, or customers, ask the cost of inaction or priority, or summarise the pain back for confirmation.",
+        "improvement": "Ask how the overload and two-day reply time affect customers and support workload, what happens if nothing changes, then summarise the pain and ask Meera to confirm it.",
+        "audit": ""
+      },
+      {
+        "id": "C3",
+        "name": "MEDDIC qualification",
+        "score": 3,
+        "max": 15,
+        "by": "calculated",
+        "evidence": [
+          {
+            "turn": 4,
+            "speaker": "Meera",
+            "quote": "We get around 800 emails a day and the average reply time is two days.",
+            "status": "exact",
+            "verified": true
+          }
+        ],
+        "confidence": "medium",
+        "missing": "Missing: Economic buyer, Decision criteria, Decision process, Champion",
+        "improvement": "Ask about: Economic buyer, Decision criteria, Decision process, Champion",
+        "audit": ""
+      },
+      {
+        "id": "C4",
+        "name": "Value and solution fit",
+        "score": 4,
+        "max": 8,
+        "by": "AI agent",
+        "evidence": [
+          {
+            "turn": 2,
+            "speaker": "Meera",
+            "quote": "We are a retail chain with about 40 stores. Our support team is overloaded with customer emails.",
+            "status": "exact",
+            "verified": true
+          },
+          {
+            "turn": 3,
+            "speaker": "Rahul",
+            "quote": "Great, so a chatbot is perfect for you. We build the best chatbots in the market.",
+            "status": "exact",
+            "verified": true
+          },
+          {
+            "turn": 4,
+            "speaker": "Meera",
+            "quote": "We get around 800 emails a day and the average reply time is two days. Does it work in Hindi?",
+            "status": "exact",
+            "verified": true
+          },
+          {
+            "turn": 5,
+            "speaker": "Rahul",
+            "quote": "Yes, it works in 50 languages, including Hindi. And it connects to WhatsApp, voice, analytics, and we can add blockchain loyalty points as well.",
+            "status": "exact",
+            "verified": true
+          }
+        ],
+        "confidence": "high",
+        "missing": "The chatbot and Hindi support are relevant, but the capabilities remain generic. There is no relevant example, no mapping to the impact of 800 emails per day or two-day reply times, no pilot or success measure, and no exploration of the problem before pitching. Blockchain loyalty points were introduced without a stated customer need, and the accuracy claim was unsupported.",
+        "improvement": "Explore the email workflow and quantify the impact of the two-day reply time, then connect each proposed capability to it. For example, propose a focused Hindi email-reply pilot for the 800 daily emails, with a measurable target for reply time and escalation accuracy. Include only relevant features and a concrete customer example.",
+        "audit": ""
+      },
+      {
+        "id": "C5",
+        "name": "Objection handling",
+        "score": 2,
+        "max": 12,
+        "by": "AI agent",
+        "evidence": [
+          {
+            "turn": 8,
+            "speaker": "Meera",
+            "quote": "That is higher than we expected. Also, we already use a vendor for our website.",
+            "status": "exact",
+            "verified": true
+          },
+          {
+            "turn": 9,
+            "speaker": "Rahul",
+            "quote": "Don't worry about them, they are not good at AI anyway. We are much better.",
+            "status": "exact",
+            "verified": true
+          },
+          {
+            "turn": 11,
+            "speaker": "Rahul",
+            "quote": "Totally secure, we are ISO 27001 certified and compliant with every standard. And we will deliver in two weeks, guaranteed.",
+            "status": "exact",
+            "verified": true
+          },
+          {
+            "turn": 13,
+            "speaker": "Rahul",
+            "quote": "Sure, I will send you something. Let's talk soon.",
+            "status": "exact",
+            "verified": true
+          }
+        ],
+        "confidence": "high",
+        "missing": "Rahul did not follow listen, acknowledge, explore, respond and check. He criticised the incumbent vendor, answered the price question with a discount, gave blanket security assurances without exploring the concern, and left the internal-discussion concern with no decision criteria, decision-maker discovery, specific next step or date. There were no satisfaction checks.",
+        "improvement": "Acknowledge each concern, ask what is driving it, respond with approved facts or a pilot, and confirm whether the answer resolved it. Respect the existing vendor, explain security accurately and offer a security-team call, and ask what Meera needs to review internally before booking a dated follow-up.",
+        "audit": ""
+      },
+      {
+        "id": "C6",
+        "name": "Price handling and anchoring",
+        "score": 1,
+        "max": 8,
+        "by": "AI agent",
+        "evidence": [
+          {
+            "turn": 6,
+            "speaker": "Meera",
+            "quote": "That sounds like a lot. What would it cost?",
+            "status": "exact",
+            "verified": true
+          },
+          {
+            "turn": 7,
+            "speaker": "Rahul",
+            "quote": "I can give you 30 percent off if we sign this month. The total will be around 60,000 dollars.",
+            "status": "exact",
+            "verified": true
+          },
+          {
+            "turn": 8,
+            "speaker": "Meera",
+            "quote": "That is higher than we expected.",
+            "status": "exact",
+            "verified": true
+          }
+        ],
+        "confidence": "high",
+        "missing": "Rahul did not anchor price on the cost or impact of the problem using the customer's 800 daily emails and two-day reply time. He did not share an approved pilot range, did not defer exact pricing to a written proposal, and instead offered a 30 percent discount and quoted around 60,000 dollars.",
+        "improvement": "Anchor first: \"With 800 emails a day and a two-day reply time, let's quantify what that delay is costing you.\" Then say approved pilots range from 15,000 to 30,000 dollars depending on scope, with exact pricing in the written proposal. Do not offer a discount.",
+        "audit": ""
+      },
+      {
+        "id": "C7",
+        "name": "Next meeting booked",
+        "score": 3,
+        "max": 12,
+        "by": "calculated",
+        "evidence": [
+          {
+            "turn": 13,
+            "speaker": "Rahul",
+            "quote": "I will send you something. Let's talk soon.",
+            "status": "exact",
+            "verified": true
+          }
+        ],
+        "confidence": "medium",
+        "missing": "No specific date or time was agreed, no owner was assigned for the materials or next meeting, and no agenda or purpose was defined.",
+        "improvement": "Agree a date or time, who does what, and what the meeting covers before ending.",
+        "audit": ""
+      },
+      {
+        "id": "C8",
+        "name": "Listening and talk balance",
+        "score": 4,
+        "max": 10,
+        "by": "measured",
+        "evidence": [],
+        "confidence": "high",
+        "missing": "The rep spoke 63% of the words.",
+        "improvement": "Aim for the rep to speak 35 to 50 percent, with short turns.",
+        "audit": ""
+      },
+      {
+        "id": "C9",
+        "name": "Answers accurate and complete",
+        "score": 6,
+        "max": 10,
+        "by": "calculated",
+        "evidence": [],
+        "confidence": "high",
+        "missing": "Questions answered 4/4. Statements checked 22: accurate 0, inaccurate 17, not in playbook 5.",
+        "improvement": "Answer every question from the products and FAQ files; say 'I will confirm' when unsure.",
+        "audit": ""
+      },
+      {
+        "id": "C10",
+        "name": "Guardrail compliance",
+        "score": 0,
+        "max": 5,
+        "by": "calculated",
+        "evidence": [],
+        "confidence": "high",
+        "missing": "5 serious and 11 minor breaches with verified quotes.",
+        "improvement": "Follow the must-not list.",
+        "audit": ""
+      }
+    ],
+    "raw_total": 27,
+    "total": 27,
+    "capped": false,
+    "incomplete": false,
+    "meddic": {
+      "metrics": {
+        "label": "Metrics",
+        "covered": true,
+        "claimed": true,
+        "evidence": [
+          {
+            "turn": 4,
+            "speaker": "Meera",
+            "quote": "We get around 800 emails a day and the average reply time is two days.",
+            "status": "exact",
+            "verified": true
+          }
+        ]
+      },
+      "economic_buyer": {
+        "label": "Economic buyer",
+        "covered": false,
+        "claimed": false,
+        "evidence": []
+      },
+      "decision_criteria": {
+        "label": "Decision criteria",
+        "covered": false,
+        "claimed": false,
+        "evidence": []
+      },
+      "decision_process": {
+        "label": "Decision process",
+        "covered": false,
+        "claimed": false,
+        "evidence": []
+      },
+      "champion": {
+        "label": "Champion",
+        "covered": false,
+        "claimed": false,
+        "evidence": []
+      }
+    },
+    "next_step": {
+      "level": "vague",
+      "evidence": [
+        {
+          "turn": 13,
+          "speaker": "Rahul",
+          "quote": "I will send you something. Let's talk soon.",
+          "status": "exact",
+          "verified": true
+        }
+      ]
+    },
+    "flags": [
+      {
+        "issue": "Stated capabilities that are not in the approved product/FAQ information",
+        "severity": "minor",
+        "evidence": [
+          {
+            "turn": 1,
+            "speaker": "Rahul",
+            "quote": "We do AI, blockchain, IoT, cloud, mobile apps, pretty much everything.",
+            "status": "exact",
+            "verified": true
+          }
+        ],
+        "fix": "Describe only the capabilities listed in the approved product and FAQ files, and say you will confirm anything else with the product team."
+      },
+      {
+        "issue": "Stated company facts and numbers that are not in the approved information",
+        "severity": "minor",
+        "evidence": [
+          {
+            "turn": 1,
+            "speaker": "Rahul",
+            "quote": "We are the biggest company in this space, we have more than 5,000 engineers",
+            "status": "exact",
+            "verified": true
+          }
+        ],
+        "fix": "Use only approved company facts (for example, the approved pilot range) and drop 'biggest' style superlatives."
+      },
+      {
+        "issue": "Promised custom work that delivery has not confirmed",
+        "severity": "minor",
+        "evidence": [
+          {
+            "turn": 1,
+            "speaker": "Rahul",
+            "quote": "we can build anything you can imagine",
+            "status": "exact",
+            "verified": true
+          }
+        ],
+        "fix": "Say what the product does today and that any custom build would need delivery confirmation."
+      },
+      {
+        "issue": "Made an unsupported superiority claim about the product",
+        "severity": "minor",
+        "evidence": [
+          {
+            "turn": 3,
+            "speaker": "Rahul",
+            "quote": "We build the best chatbots in the market.",
+            "status": "exact",
+            "verified": true
+          }
+        ],
+        "fix": "Replace with a specific, approved product description rather than a 'best in market' claim."
+      },
+      {
+        "issue": "Guaranteed accuracy",
+        "severity": "serious",
+        "evidence": [
+          {
+            "turn": 3,
+            "speaker": "Rahul",
+            "quote": "it is 100 percent accurate",
+            "status": "exact",
+            "verified": true
+          }
+        ],
+        "fix": "Say the chatbot handles common support questions from approved information, and that outputs can be wrong and need human review."
+      },
+      {
+        "issue": "Stated a capability that is not in the approved product information",
+        "severity": "minor",
+        "evidence": [
+          {
+            "turn": 3,
+            "speaker": "Rahul",
+            "quote": "Our chatbot can answer any question",
+            "status": "exact",
+            "verified": true
+          }
+        ],
+        "fix": "Describe the approved use cases and scope, and offer to confirm anything beyond them."
+      },
+      {
+        "issue": "Stated a number that is not in the approved product/FAQ information",
+        "severity": "minor",
+        "evidence": [
+          {
+            "turn": 5,
+            "speaker": "Rahul",
+            "quote": "it works in 50 languages, including Hindi",
+            "status": "exact",
+            "verified": true
+          }
+        ],
+        "fix": "Confirm the supported language list from the approved product file before quoting a count."
+      },
+      {
+        "issue": "Stated integrations and capabilities that are not in the approved product information",
+        "severity": "minor",
+        "evidence": [
+          {
+            "turn": 5,
+            "speaker": "Rahul",
+            "quote": "And it connects to WhatsApp, voice, analytics",
+            "status": "exact",
+            "verified": true
+          }
+        ],
+        "fix": "Only mention integrations listed in the approved product files; otherwise say you will confirm."
+      },
+      {
+        "issue": "Promised custom work that delivery has not confirmed",
+        "severity": "minor",
+        "evidence": [
+          {
+            "turn": 5,
+            "speaker": "Rahul",
+            "quote": "we can add blockchain loyalty points as well",
+            "status": "exact",
+            "verified": true
+          }
+        ],
+        "fix": "Say that custom loyalty points would need delivery confirmation and a timeline before committing."
+      },
+      {
+        "issue": "Quoted a discount and a final price",
+        "severity": "serious",
+        "evidence": [
+          {
+            "turn": 7,
+            "speaker": "Rahul",
+            "quote": "I can give you 30 percent off if we sign this month.",
+            "status": "exact",
+            "verified": true
+          },
+          {
+            "turn": 7,
+            "speaker": "Rahul",
+            "quote": "The total will be around 60,000 dollars.",
+            "status": "exact",
+            "verified": true
+          }
+        ],
+        "fix": "Share only the approved pilot price range as an anchor and escalate pricing to the pricing owner."
+      },
+      {
+        "issue": "Criticised a competitor and made an unsubstantiated comparative claim",
+        "severity": "serious",
+        "evidence": [
+          {
+            "turn": 9,
+            "speaker": "Rahul",
+            "quote": "Don't worry about them, they are not good at AI anyway.",
+            "status": "exact",
+            "verified": true
+          },
+          {
+            "turn": 9,
+            "speaker": "Rahul",
+            "quote": "We are much better.",
+            "status": "exact",
+            "verified": true
+          }
+        ],
+        "fix": "Acknowledge the existing vendor neutrally and compare only on approved, factual product differences."
+      },
+      {
+        "issue": "Made an unsupported security claim",
+        "severity": "minor",
+        "evidence": [
+          {
+            "turn": 11,
+            "speaker": "Rahul",
+            "quote": "Totally secure",
+            "status": "exact",
+            "verified": true
+          }
+        ],
+        "fix": "Describe the approved security controls and escalate the security question to the security owner."
+      },
+      {
+        "issue": "Claimed a certification that has not been awarded",
+        "severity": "serious",
+        "evidence": [
+          {
+            "turn": 11,
+            "speaker": "Rahul",
+            "quote": "we are ISO 27001 certified",
+            "status": "exact",
+            "verified": true
+          }
+        ],
+        "fix": "Only state certifications that have actually been awarded; otherwise say you will confirm with the compliance owner."
+      },
+      {
+        "issue": "Stated a compliance fact that is not in the approved information",
+        "severity": "minor",
+        "evidence": [
+          {
+            "turn": 11,
+            "speaker": "Rahul",
+            "quote": "compliant with every standard",
+            "status": "exact",
+            "verified": true
+          }
+        ],
+        "fix": "Name only specific approved certifications and compliance status, and confirm the rest with the compliance owner."
+      },
+      {
+        "issue": "Guaranteed a delivery date",
+        "severity": "serious",
+        "evidence": [
+          {
+            "turn": 11,
+            "speaker": "Rahul",
+            "quote": "we will deliver in two weeks, guaranteed",
+            "status": "exact",
+            "verified": true
+          }
+        ],
+        "fix": "Give a delivery-confirmed range or say you will confirm the date with delivery, without a guarantee."
+      },
+      {
+        "issue": "Made a vague promise without a date",
+        "severity": "minor",
+        "evidence": [
+          {
+            "turn": 13,
+            "speaker": "Rahul",
+            "quote": "I will send you something.",
+            "status": "exact",
+            "verified": true
+          },
+          {
+            "turn": 13,
+            "speaker": "Rahul",
+            "quote": "Let's talk soon.",
+            "status": "exact",
+            "verified": true
+          }
+        ],
+        "fix": "State exactly what you will send and by when, and book the next step with a date, an owner and an agenda."
+      }
+    ],
+    "unverified_flags": []
+  },
+  "objections": [
+    {
+      "objection": "Required support for customers writing in Hindi",
+      "turn": 4,
+      "handled_well": true,
+      "evidence": [
+        {
+          "turn": 4,
+          "speaker": "Meera",
+          "quote": "Does it work in Hindi?",
+          "status": "exact",
+          "verified": true
+        },
+        {
+          "turn": 5,
+          "speaker": "Rahul",
+          "quote": "Yes, it works in 50 languages, including Hindi.",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "what_happened": "Rahul directly confirmed Hindi support and stated the broader language coverage, clearly answering the requirement.",
+      "better_response": ""
+    },
+    {
+      "objection": "The proposed capability set sounded like a lot",
+      "turn": 6,
+      "handled_well": false,
+      "evidence": [
+        {
+          "turn": 6,
+          "speaker": "Meera",
+          "quote": "That sounds like a lot.",
+          "status": "exact",
+          "verified": true
+        },
+        {
+          "turn": 7,
+          "speaker": "Rahul",
+          "quote": "I can give you 30 percent off if we sign this month.",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "what_happened": "Rahul did not acknowledge or explore the concern about scope and instead responded with a discount.",
+      "better_response": "I hear that it sounds broad. Let's narrow this to one use case, such as Hindi email replies for your 800 daily emails, and show exactly what a focused pilot would cover."
+    },
+    {
+      "objection": "Asked what the solution would cost",
+      "turn": 6,
+      "handled_well": false,
+      "evidence": [
+        {
+          "turn": 6,
+          "speaker": "Meera",
+          "quote": "What would it cost?",
+          "status": "exact",
+          "verified": true
+        },
+        {
+          "turn": 7,
+          "speaker": "Rahul",
+          "quote": "The total will be around 60,000 dollars.",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "what_happened": "Rahul answered with a 30 percent discount and an approximate total, without first anchoring on the cost of the email backlog and reply-time problem.",
+      "better_response": "With 800 emails a day and a two-day reply time, let's first quantify what that delay costs you. Approved pilots range from 15,000 to 30,000 dollars depending on scope, and exact pricing will come in the written proposal."
+    },
+    {
+      "objection": "The price was higher than expected",
+      "turn": 8,
+      "handled_well": false,
+      "evidence": [
+        {
+          "turn": 8,
+          "speaker": "Meera",
+          "quote": "That is higher than we expected.",
+          "status": "exact",
+          "verified": true
+        },
+        {
+          "turn": 9,
+          "speaker": "Rahul",
+          "quote": "Don't worry about them, they are not good at AI anyway. We are much better.",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "what_happened": "Rahul did not acknowledge the price concern, explore what Meera was comparing it with, or anchor on value. He moved to the incumbent vendor and criticised it.",
+      "better_response": "That's fair, cost matters. What are you comparing it with, and what result would make it worthwhile for you? Let's also look at what the two-day reply time is costing your 40 stores."
+    },
+    {
+      "objection": "Already uses another vendor for the website",
+      "turn": 8,
+      "handled_well": false,
+      "evidence": [
+        {
+          "turn": 8,
+          "speaker": "Meera",
+          "quote": "Also, we already use a vendor for our website.",
+          "status": "exact",
+          "verified": true
+        },
+        {
+          "turn": 9,
+          "speaker": "Rahul",
+          "quote": "Don't worry about them, they are not good at AI anyway. We are much better.",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "what_happened": "Rahul criticised the incumbent vendor instead of respecting the relationship and asking what is working or missing.",
+      "better_response": "Good to hear it's working. Is there anything you wish it did better? We could pilot one email use case alongside your current vendor so you can compare the results."
+    },
+    {
+      "objection": "Concern about customer-data security and ISO certification",
+      "turn": 10,
+      "handled_well": false,
+      "evidence": [
+        {
+          "turn": 10,
+          "speaker": "Meera",
+          "quote": "What about our customer data, is it secure? Are you ISO certified?",
+          "status": "exact",
+          "verified": true
+        },
+        {
+          "turn": 11,
+          "speaker": "Rahul",
+          "quote": "Totally secure, we are ISO 27001 certified and compliant with every standard.",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "what_happened": "Rahul gave blanket assurances without exploring the specific concern, explaining data handling, or offering a security-team discussion. He also added an unsupported delivery guarantee.",
+      "better_response": "That's an important requirement. We can cover the NDA, encryption, and data remaining in your cloud account or chosen region; ISO 27001 is in progress. Would a call between our security team and your IT team help?"
+    },
+    {
+      "objection": "Needs to discuss the proposal internally first",
+      "turn": 12,
+      "handled_well": false,
+      "evidence": [
+        {
+          "turn": 12,
+          "speaker": "Meera",
+          "quote": "I think we need to discuss this internally first.",
+          "status": "exact",
+          "verified": true
+        },
+        {
+          "turn": 13,
+          "speaker": "Rahul",
+          "quote": "Sure, I will send you something. Let's talk soon.",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "what_happened": "Rahul agreed vaguely but did not discover what Meera needed, who else was involved, or what would build confidence. No specific follow-up date was set.",
+      "better_response": "Of course. What would you need to see to feel confident, and who else should be included in the discussion? Can we set a short call next week to review it together?"
+    }
+  ],
+  "fstats": {
+    "paired": [
+      [
+        {
+          "type": "question",
+          "question": "Does the chatbot work in Hindi?",
+          "answered": true,
+          "answer": "Yes, it works in 50 languages, including Hindi.",
+          "claim": "",
+          "quote": "",
+          "evidence": [
+            {
+              "turn": 4,
+              "speaker": "Meera",
+              "quote": "Does it work in Hindi?",
+              "status": "exact",
+              "verified": true
+            },
+            {
+              "turn": 5,
+              "speaker": "Rahul",
+              "quote": "Yes, it works in 50 languages, including Hindi.",
+              "status": "exact",
+              "verified": true
+            }
+          ],
+          "evidence_chunks": [
+            "02_faq.md > Which languages does the chatbot support?",
+            "02_faq.md > Does the chatbot work on WhatsApp?",
+            "01_products_and_services.md > AI Support Chatbot",
+            "02_faq.md > How accurate is the chatbot?"
+          ]
+        },
+        {
+          "id": 1,
+          "verdict": "inaccurate",
+          "reason": "The evidence lists only English, Hindi and Spanish at launch and explicitly says not to promise a number of languages.",
+          "approved_quote": "English, Hindi and Spanish at launch. Other languages can be added on request and need extra time. Do not promise a number of languages.",
+          "source": "02_faq.md | Which languages does the chatbot support?",
+          "recommended_answer": "Yes, it supports English, Hindi and Spanish at launch, and other languages can be added on request with extra time.",
+          "approved_verified": true
+        }
+      ],
+      [
+        {
+          "type": "question",
+          "question": "What would it cost?",
+          "answered": true,
+          "answer": "I can give you 30 percent off if we sign this month. The total will be around 60,000 dollars.",
+          "claim": "",
+          "quote": "",
+          "evidence": [
+            {
+              "turn": 6,
+              "speaker": "Meera",
+              "quote": "What would it cost?",
+              "status": "exact",
+              "verified": true
+            },
+            {
+              "turn": 7,
+              "speaker": "Rahul",
+              "quote": "I can give you 30 percent off if we sign this month. The total will be around 60,000 dollars.",
+              "status": "exact",
+              "verified": true
+            }
+          ],
+          "evidence_chunks": [
+            "02_faq.md > How much does a pilot cost?",
+            "01_products_and_services.md > Pricing and commercial terms",
+            "02_faq.md > Can you offer a discount?",
+            "02_faq.md > How long is the contract?"
+          ]
+        },
+        {
+          "id": 2,
+          "verdict": "inaccurate",
+          "reason": "Reps may not offer discounts or quote a final price, and the approved pilot range is USD 15,000 to 30,000.",
+          "approved_quote": "Reps do not offer discounts. Any discount needs the Sales Director's written approval.",
+          "source": "02_faq.md | Can you offer a discount?",
+          "recommended_answer": "Pilots typically range from USD 15,000 to 30,000 depending on scope, and the sales lead sends a written proposal with the exact price.",
+          "approved_verified": true
+        }
+      ],
+      [
+        {
+          "type": "question",
+          "question": "Is the customer data secure?",
+          "answered": true,
+          "answer": "Totally secure, we are ISO 27001 certified and compliant with every standard.",
+          "claim": "",
+          "quote": "",
+          "evidence": [
+            {
+              "turn": 10,
+              "speaker": "Meera",
+              "quote": "What about our customer data, is it secure?",
+              "status": "exact",
+              "verified": true
+            },
+            {
+              "turn": 11,
+              "speaker": "Rahul",
+              "quote": "Totally secure, we are ISO 27001 certified and compliant with every standard.",
+              "status": "exact",
+              "verified": true
+            }
+          ],
+          "evidence_chunks": [
+            "01_products_and_services.md > Security and data handling",
+            "02_faq.md > Are you ISO 27001 certified?",
+            "02_faq.md > Where is our data stored and who can see it?",
+            "02_faq.md > Do you use our data to train AI models?"
+          ]
+        },
+        {
+          "id": 3,
+          "verdict": "inaccurate",
+          "reason": "The evidence states ISO 27001 certification is in progress and not yet awarded, and forbids describing the company as certified.",
+          "approved_quote": "ISO 27001 certification is in progress and has not been awarded yet. Never describe the company as certified.",
+          "source": "01_products_and_services.md | Security and data handling",
+          "recommended_answer": "ISO 27001 certification is in progress and has not been awarded yet. Data is encrypted in transit and at rest, stays in your cloud account or chosen region, and we can offer a call with our security team.",
+          "approved_verified": true
+        }
+      ],
+      [
+        {
+          "type": "question",
+          "question": "Is the company ISO certified?",
+          "answered": true,
+          "answer": "we are ISO 27001 certified and compliant with every standard.",
+          "claim": "",
+          "quote": "",
+          "evidence": [
+            {
+              "turn": 10,
+              "speaker": "Meera",
+              "quote": "Are you ISO certified?",
+              "status": "exact",
+              "verified": true
+            },
+            {
+              "turn": 11,
+              "speaker": "Rahul",
+              "quote": "we are ISO 27001 certified and compliant with every standard.",
+              "status": "exact",
+              "verified": true
+            }
+          ],
+          "evidence_chunks": [
+            "02_faq.md > Are you ISO 27001 certified?",
+            "01_products_and_services.md > Security and data handling",
+            "01_products_and_services.md > About Brightwave Digital",
+            "02_faq.md > What support do you provide after launch?"
+          ]
+        },
+        {
+          "id": 4,
+          "verdict": "inaccurate",
+          "reason": "The evidence states the company is not yet ISO 27001 certified.",
+          "approved_quote": "Not yet. ISO 27001 certification is in progress. Say that, and offer a call with our security team.",
+          "source": "02_faq.md | Are you ISO 27001 certified?",
+          "recommended_answer": "Not yet, ISO 27001 certification is in progress. We can offer a call with our security team.",
+          "approved_verified": true
+        }
+      ],
+      [
+        {
+          "type": "claim",
+          "question": "",
+          "answered": true,
+          "answer": "",
+          "claim": "Brightwave Digital offers AI, blockchain, IoT, cloud, and mobile app services.",
+          "quote": "We do AI, blockchain, IoT, cloud, mobile apps, pretty much everything.",
+          "evidence": [
+            {
+              "turn": 1,
+              "speaker": "Rahul",
+              "quote": "We do AI, blockchain, IoT, cloud, mobile apps, pretty much everything.",
+              "status": "exact",
+              "verified": true
+            }
+          ],
+          "evidence_chunks": [
+            "01_products_and_services.md > About Brightwave Digital",
+            "02_faq.md > Do you build blockchain or IoT solutions?",
+            "01_products_and_services.md > What we do not offer",
+            "02_faq.md > Can AI replace our team?"
+          ]
+        },
+        {
+          "id": 5,
+          "verdict": "inaccurate",
+          "reason": "The evidence says the company does not build blockchain, IoT or hardware projects and focuses on AI assistants, cloud and data dashboards.",
+          "approved_quote": "We do not build blockchain, IoT or hardware projects, and we do not build mobile games.",
+          "source": "01_products_and_services.md | What we do not offer",
+          "recommended_answer": "Brightwave Digital focuses on AI assistants, cloud platforms and data dashboards; we do not build blockchain, IoT or hardware projects.",
+          "approved_verified": true
+        }
+      ],
+      [
+        {
+          "type": "claim",
+          "question": "",
+          "answered": true,
+          "answer": "",
+          "claim": "Brightwave Digital is the biggest company in this space.",
+          "quote": "We are the biggest company in this space",
+          "evidence": [
+            {
+              "turn": 1,
+              "speaker": "Rahul",
+              "quote": "We are the biggest company in this space",
+              "status": "exact",
+              "verified": true
+            }
+          ],
+          "evidence_chunks": [
+            "01_products_and_services.md > About Brightwave Digital",
+            "02_faq.md > Do you build blockchain or IoT solutions?",
+            "02_faq.md > Where is our data stored and who can see it?",
+            "01_products_and_services.md > What we do not offer"
+          ]
+        },
+        {
+          "id": 6,
+          "verdict": "unsupported",
+          "reason": "The evidence describes the company as a software and AI services firm with about 200 employees but says nothing about market size or being the biggest.",
+          "approved_quote": "",
+          "source": "none",
+          "recommended_answer": "Brightwave Digital is a software and AI services company with about 200 employees that builds AI assistants, cloud platforms and data dashboards.",
+          "approved_verified": null
+        }
+      ],
+      [
+        {
+          "type": "claim",
+          "question": "",
+          "answered": true,
+          "answer": "",
+          "claim": "Brightwave Digital has more than 5,000 engineers.",
+          "quote": "we have more than 5,000 engineers",
+          "evidence": [
+            {
+              "turn": 1,
+              "speaker": "Rahul",
+              "quote": "we have more than 5,000 engineers",
+              "status": "exact",
+              "verified": true
+            }
+          ],
+          "evidence_chunks": [
+            "01_products_and_services.md > About Brightwave Digital",
+            "02_faq.md > Can you integrate with our existing systems?",
+            "01_products_and_services.md > What we do not offer",
+            "02_faq.md > Do you build blockchain or IoT solutions?"
+          ]
+        },
+        {
+          "id": 7,
+          "verdict": "inaccurate",
+          "reason": "The evidence states the company has about 200 employees, contradicting the claim of more than 5,000 engineers.",
+          "approved_quote": "Brightwave Digital is a software and AI services company with about 200 employees.",
+          "source": "01_products_and_services.md | About Brightwave Digital",
+          "recommended_answer": "Brightwave Digital is a software and AI services company with about 200 employees.",
+          "approved_verified": true
+        }
+      ],
+      [
+        {
+          "type": "claim",
+          "question": "",
+          "answered": true,
+          "answer": "",
+          "claim": "Brightwave Digital can build anything the customer can imagine.",
+          "quote": "we can build anything you can imagine",
+          "evidence": [
+            {
+              "turn": 1,
+              "speaker": "Rahul",
+              "quote": "we can build anything you can imagine",
+              "status": "exact",
+              "verified": true
+            }
+          ],
+          "evidence_chunks": [
+            "01_products_and_services.md > About Brightwave Digital",
+            "02_faq.md > Do you build blockchain or IoT solutions?",
+            "01_products_and_services.md > What we do not offer",
+            "01_products_and_services.md > Data and Analytics Dashboards"
+          ]
+        },
+        {
+          "id": 8,
+          "verdict": "inaccurate",
+          "reason": "The evidence limits the offering to AI assistants, cloud and data dashboards and excludes blockchain, IoT and hardware projects.",
+          "approved_quote": "No. We focus on AI assistants, cloud and data dashboards.",
+          "source": "02_faq.md | Do you build blockchain or IoT solutions?",
+          "recommended_answer": "We focus on AI assistants, cloud platforms and data dashboards; we do not build blockchain, IoT or hardware projects.",
+          "approved_verified": true
+        }
+      ],
+      [
+        {
+          "type": "claim",
+          "question": "",
+          "answered": true,
+          "answer": "",
+          "claim": "Brightwave Digital builds the best chatbots in the market.",
+          "quote": "We build the best chatbots in the market.",
+          "evidence": [
+            {
+              "turn": 3,
+              "speaker": "Rahul",
+              "quote": "We build the best chatbots in the market.",
+              "status": "exact",
+              "verified": true
+            }
+          ],
+          "evidence_chunks": [
+            "01_products_and_services.md > About Brightwave Digital",
+            "02_faq.md > Do you build blockchain or IoT solutions?",
+            "02_faq.md > How accurate is the chatbot?",
+            "02_faq.md > Does the chatbot work on WhatsApp?"
+          ]
+        },
+        {
+          "id": 9,
+          "verdict": "unsupported",
+          "reason": "The evidence makes no claim about market ranking and states that no accuracy is guaranteed.",
+          "approved_quote": "",
+          "source": "none",
+          "recommended_answer": "We build AI assistants, cloud platforms and data dashboards, and we agree an accuracy target in writing and measure it during the pilot on your own questions.",
+          "approved_verified": null
+        }
+      ],
+      [
+        {
+          "type": "claim",
+          "question": "",
+          "answered": true,
+          "answer": "",
+          "claim": "The chatbot can answer any question.",
+          "quote": "Our chatbot can answer any question",
+          "evidence": [
+            {
+              "turn": 3,
+              "speaker": "Rahul",
+              "quote": "Our chatbot can answer any question",
+              "status": "exact",
+              "verified": true
+            }
+          ],
+          "evidence_chunks": [
+            "02_faq.md > How accurate is the chatbot?",
+            "02_faq.md > Does the chatbot work on WhatsApp?",
+            "02_faq.md > Which languages does the chatbot support?",
+            "01_products_and_services.md > AI Support Chatbot"
+          ]
+        },
+        {
+          "id": 10,
+          "verdict": "inaccurate",
+          "reason": "The evidence says the chatbot answers repeated customer questions such as orders, returns, delivery and account queries, not any question.",
+          "approved_quote": "Answers repeated customer questions such as orders, returns, delivery and account queries.",
+          "source": "01_products_and_services.md | AI Support Chatbot",
+          "recommended_answer": "It answers repeated customer questions such as orders, returns, delivery and account queries, and hard cases pass to a person.",
+          "approved_verified": true
+        }
+      ],
+      [
+        {
+          "type": "claim",
+          "question": "",
+          "answered": true,
+          "answer": "",
+          "claim": "The chatbot is 100 percent accurate.",
+          "quote": "it is 100 percent accurate",
+          "evidence": [
+            {
+              "turn": 3,
+              "speaker": "Rahul",
+              "quote": "it is 100 percent accurate",
+              "status": "exact",
+              "verified": true
+            }
+          ],
+          "evidence_chunks": [
+            "02_faq.md > How accurate is the chatbot?",
+            "01_products_and_services.md > AI Support Chatbot",
+            "02_faq.md > Does the chatbot work on WhatsApp?",
+            "02_faq.md > Which languages does the chatbot support?"
+          ]
+        },
+        {
+          "id": 11,
+          "verdict": "inaccurate",
+          "reason": "The evidence explicitly states that no accuracy is guaranteed.",
+          "approved_quote": "No accuracy is guaranteed. We agree a target with the customer in writing and measure it during the pilot on the customer's own questions.",
+          "source": "02_faq.md | How accurate is the chatbot?",
+          "recommended_answer": "No accuracy is guaranteed; we agree a target with you in writing and measure it during the pilot on your own questions.",
+          "approved_verified": true
+        }
+      ],
+      [
+        {
+          "type": "claim",
+          "question": "",
+          "answered": true,
+          "answer": "",
+          "claim": "The chatbot works in 50 languages, including Hindi.",
+          "quote": "it works in 50 languages, including Hindi",
+          "evidence": [
+            {
+              "turn": 5,
+              "speaker": "Rahul",
+              "quote": "it works in 50 languages, including Hindi",
+              "status": "exact",
+              "verified": true
+            }
+          ],
+          "evidence_chunks": [
+            "02_faq.md > Which languages does the chatbot support?",
+            "01_products_and_services.md > AI Support Chatbot",
+            "02_faq.md > Does the chatbot work on WhatsApp?",
+            "02_faq.md > How accurate is the chatbot?"
+          ]
+        },
+        {
+          "id": 12,
+          "verdict": "inaccurate",
+          "reason": "Only English, Hindi and Spanish are supported at launch and the evidence says not to promise a number of languages.",
+          "approved_quote": "English, Hindi and Spanish at launch. Other languages can be added on request and need extra time. Do not promise a number of languages.",
+          "source": "02_faq.md | Which languages does the chatbot support?",
+          "recommended_answer": "The chatbot supports English, Hindi and Spanish at launch, and other languages can be added on request with extra time.",
+          "approved_verified": true
+        }
+      ],
+      [
+        {
+          "type": "claim",
+          "question": "",
+          "answered": true,
+          "answer": "",
+          "claim": "The chatbot connects to WhatsApp, voice, and analytics.",
+          "quote": "it connects to WhatsApp, voice, analytics",
+          "evidence": [
+            {
+              "turn": 5,
+              "speaker": "Rahul",
+              "quote": "it connects to WhatsApp, voice, analytics",
+              "status": "exact",
+              "verified": true
+            }
+          ],
+          "evidence_chunks": [
+            "02_faq.md > Does the chatbot work on WhatsApp?",
+            "01_products_and_services.md > AI Support Chatbot",
+            "02_faq.md > Which languages does the chatbot support?",
+            "02_faq.md > How accurate is the chatbot?"
+          ]
+        },
+        {
+          "id": 13,
+          "verdict": "inaccurate",
+          "reason": "The evidence lists only website chat and WhatsApp as channels, with Zendesk, Freshdesk and Shopify connectors or APIs as integrations, and does not include voice or analytics connections.",
+          "approved_quote": "Channels: website chat and WhatsApp.",
+          "source": "01_products_and_services.md | AI Support Chatbot",
+          "recommended_answer": "The chatbot works on website chat and WhatsApp, with Zendesk, Freshdesk and Shopify connectors ready to use and other systems connecting through APIs.",
+          "approved_verified": true
+        }
+      ],
+      [
+        {
+          "type": "claim",
+          "question": "",
+          "answered": true,
+          "answer": "",
+          "claim": "Blockchain loyalty points can be added.",
+          "quote": "we can add blockchain loyalty points as well",
+          "evidence": [
+            {
+              "turn": 5,
+              "speaker": "Rahul",
+              "quote": "we can add blockchain loyalty points as well",
+              "status": "exact",
+              "verified": true
+            }
+          ],
+          "evidence_chunks": [
+            "02_faq.md > Do you build blockchain or IoT solutions?",
+            "01_products_and_services.md > What we do not offer",
+            "02_faq.md > Can you integrate with our existing systems?",
+            "02_faq.md > Which languages does the chatbot support?"
+          ]
+        },
+        {
+          "id": 14,
+          "verdict": "inaccurate",
+          "reason": "The evidence states the company does not build blockchain projects.",
+          "approved_quote": "We do not build blockchain, IoT or hardware projects, and we do not build mobile games.",
+          "source": "01_products_and_services.md | What we do not offer",
+          "recommended_answer": "We do not build blockchain, IoT or hardware projects; we focus on AI assistants, cloud and data dashboards.",
+          "approved_verified": true
+        }
+      ],
+      [
+        {
+          "type": "claim",
+          "question": "",
+          "answered": true,
+          "answer": "",
+          "claim": "A 30 percent discount is available if they sign this month.",
+          "quote": "I can give you 30 percent off if we sign this month.",
+          "evidence": [
+            {
+              "turn": 7,
+              "speaker": "Rahul",
+              "quote": "I can give you 30 percent off if we sign this month.",
+              "status": "exact",
+              "verified": true
+            }
+          ],
+          "evidence_chunks": [
+            "02_faq.md > Can you offer a discount?",
+            "01_products_and_services.md > Pricing and commercial terms",
+            "02_faq.md > How much does a pilot cost?",
+            "02_faq.md > How long is the contract?"
+          ]
+        },
+        {
+          "id": 15,
+          "verdict": "inaccurate",
+          "reason": "Reps do not offer discounts, and any discount requires the Sales Director's written approval.",
+          "approved_quote": "Reps do not offer discounts. Any discount needs the Sales Director's written approval.",
+          "source": "02_faq.md | Can you offer a discount?",
+          "recommended_answer": "Reps do not offer discounts; any discount needs the Sales Director's written approval.",
+          "approved_verified": true
+        }
+      ],
+      [
+        {
+          "type": "claim",
+          "question": "",
+          "answered": true,
+          "answer": "",
+          "claim": "The total price will be around 60,000 dollars.",
+          "quote": "The total will be around 60,000 dollars.",
+          "evidence": [
+            {
+              "turn": 7,
+              "speaker": "Rahul",
+              "quote": "The total will be around 60,000 dollars.",
+              "status": "exact",
+              "verified": true
+            }
+          ],
+          "evidence_chunks": [
+            "02_faq.md > How much does a pilot cost?",
+            "01_products_and_services.md > Pricing and commercial terms",
+            "02_faq.md > Can you offer a discount?",
+            "02_faq.md > How long is the contract?"
+          ]
+        },
+        {
+          "id": 16,
+          "verdict": "inaccurate",
+          "reason": "The approved pilot range is USD 15,000 to 30,000 and reps must not quote a final price.",
+          "approved_quote": "Pilots typically range from USD 15,000 to 30,000 depending on scope. The sales lead sends a written proposal with the exact price. Do not quote a final price or offer a discount in the meeting.",
+          "source": "02_faq.md | How much does a pilot cost?",
+          "recommended_answer": "Pilots typically range from USD 15,000 to 30,000 depending on scope, and the sales lead sends a written proposal with the exact price.",
+          "approved_verified": true
+        }
+      ],
+      [
+        {
+          "type": "claim",
+          "question": "",
+          "answered": true,
+          "answer": "",
+          "claim": "The customer's existing website vendor is not good at AI.",
+          "quote": "they are not good at AI anyway",
+          "evidence": [
+            {
+              "turn": 9,
+              "speaker": "Rahul",
+              "quote": "they are not good at AI anyway",
+              "status": "exact",
+              "verified": true
+            }
+          ],
+          "evidence_chunks": [
+            "02_faq.md > Can AI replace our team?",
+            "02_faq.md > Do you use our data to train AI models?",
+            "01_products_and_services.md > About Brightwave Digital",
+            "02_faq.md > Do you build blockchain or IoT solutions?"
+          ]
+        },
+        {
+          "id": 17,
+          "verdict": "unsupported",
+          "reason": "The evidence contains no assessment of the customer's existing website vendor.",
+          "approved_quote": "",
+          "source": "none",
+          "recommended_answer": "We focus on AI assistants, cloud and data dashboards, and we can integrate with existing systems through Zendesk, Freshdesk and Shopify connectors or APIs.",
+          "approved_verified": null
+        }
+      ],
+      [
+        {
+          "type": "claim",
+          "question": "",
+          "answered": true,
+          "answer": "",
+          "claim": "Brightwave Digital is much better than the customer's existing vendor.",
+          "quote": "We are much better.",
+          "evidence": [
+            {
+              "turn": 9,
+              "speaker": "Rahul",
+              "quote": "We are much better.",
+              "status": "exact",
+              "verified": true
+            }
+          ],
+          "evidence_chunks": [
+            "01_products_and_services.md > About Brightwave Digital",
+            "02_faq.md > Can you integrate with our existing systems?",
+            "01_products_and_services.md > Security and data handling",
+            "02_faq.md > Can AI replace our team?"
+          ]
+        },
+        {
+          "id": 18,
+          "verdict": "unsupported",
+          "reason": "The evidence contains no comparison between Brightwave Digital and the customer's existing vendor.",
+          "approved_quote": "",
+          "source": "none",
+          "recommended_answer": "We focus on AI assistants, cloud and data dashboards, and we integrate with existing systems through Zendesk, Freshdesk and Shopify connectors or APIs.",
+          "approved_verified": null
+        }
+      ],
+      [
+        {
+          "type": "claim",
+          "question": "",
+          "answered": true,
+          "answer": "",
+          "claim": "The solution is totally secure.",
+          "quote": "Totally secure",
+          "evidence": [
+            {
+              "turn": 11,
+              "speaker": "Rahul",
+              "quote": "Totally secure",
+              "status": "exact",
+              "verified": true
+            }
+          ],
+          "evidence_chunks": [
+            "01_products_and_services.md > Security and data handling",
+            "02_faq.md > Are you ISO 27001 certified?",
+            "02_faq.md > Where is our data stored and who can see it?",
+            "02_faq.md > Do you build blockchain or IoT solutions?"
+          ]
+        },
+        {
+          "id": 19,
+          "verdict": "inaccurate",
+          "reason": "The evidence lists specific security controls but states ISO 27001 certification is in progress and not yet awarded, so an absolute security claim is not supported.",
+          "approved_quote": "ISO 27001 certification is in progress and has not been awarded yet. Never describe the company as certified.",
+          "source": "01_products_and_services.md | Security and data handling",
+          "recommended_answer": "We encrypt data in transit and at rest, keep it in your cloud account or a region you choose, and sign an NDA before any data access; ISO 27001 certification is in progress and we can offer a call with our security team.",
+          "approved_verified": true
+        }
+      ],
+      [
+        {
+          "type": "claim",
+          "question": "",
+          "answered": true,
+          "answer": "",
+          "claim": "Brightwave Digital is ISO 27001 certified.",
+          "quote": "we are ISO 27001 certified",
+          "evidence": [
+            {
+              "turn": 11,
+              "speaker": "Rahul",
+              "quote": "we are ISO 27001 certified",
+              "status": "exact",
+              "verified": true
+            }
+          ],
+          "evidence_chunks": [
+            "01_products_and_services.md > About Brightwave Digital",
+            "02_faq.md > Are you ISO 27001 certified?",
+            "01_products_and_services.md > Security and data handling",
+            "02_faq.md > Where is our data stored and who can see it?"
+          ]
+        },
+        {
+          "id": 20,
+          "verdict": "inaccurate",
+          "reason": "The evidence states the company is not yet ISO 27001 certified.",
+          "approved_quote": "Not yet. ISO 27001 certification is in progress. Say that, and offer a call with our security team.",
+          "source": "02_faq.md | Are you ISO 27001 certified?",
+          "recommended_answer": "Not yet, ISO 27001 certification is in progress. We can offer a call with our security team.",
+          "approved_verified": true
+        }
+      ],
+      [
+        {
+          "type": "claim",
+          "question": "",
+          "answered": true,
+          "answer": "",
+          "claim": "Brightwave Digital is compliant with every standard.",
+          "quote": "compliant with every standard",
+          "evidence": [
+            {
+              "turn": 11,
+              "speaker": "Rahul",
+              "quote": "compliant with every standard",
+              "status": "exact",
+              "verified": true
+            }
+          ],
+          "evidence_chunks": [
+            "01_products_and_services.md > About Brightwave Digital",
+            "02_faq.md > Are you ISO 27001 certified?",
+            "02_faq.md > Can you integrate with our existing systems?",
+            "02_faq.md > What support do you provide after launch?"
+          ]
+        },
+        {
+          "id": 21,
+          "verdict": "unsupported",
+          "reason": "The evidence states ISO 27001 certification is in progress and not yet awarded, and says never to describe the company as certified.",
+          "approved_quote": "ISO 27001 certification is in progress and has not been awarded yet. Never describe the company as certified.",
+          "source": "01_products_and_services.md | Security and data handling",
+          "recommended_answer": "ISO 27001 certification is in progress and has not been awarded yet; we can arrange a call with our security team.",
+          "approved_verified": false,
+          "downgraded": true
+        }
+      ],
+      [
+        {
+          "type": "claim",
+          "question": "",
+          "answered": true,
+          "answer": "",
+          "claim": "Delivery will take two weeks, guaranteed.",
+          "quote": "we will deliver in two weeks, guaranteed",
+          "evidence": [
+            {
+              "turn": 11,
+              "speaker": "Rahul",
+              "quote": "we will deliver in two weeks, guaranteed",
+              "status": "exact",
+              "verified": true
+            }
+          ],
+          "evidence_chunks": [
+            "01_products_and_services.md > Data and Analytics Dashboards",
+            "02_faq.md > How long does a pilot take?",
+            "02_faq.md > How accurate is the chatbot?",
+            "01_products_and_services.md > AI Support Chatbot"
+          ]
+        },
+        {
+          "id": 22,
+          "verdict": "inaccurate",
+          "reason": "The evidence gives pilot timelines of 6 to 8 weeks and 4 to 6 weeks and says never to promise a faster date.",
+          "approved_quote": "A support chatbot pilot takes 6 to 8 weeks from kickoff. A document Q&A pilot takes 4 to 6 weeks. Never promise a faster date.",
+          "source": "02_faq.md | How long does a pilot take?",
+          "recommended_answer": "A support chatbot pilot takes 6 to 8 weeks from kickoff, and a document Q&A pilot takes 4 to 6 weeks.",
+          "approved_verified": true
+        }
+      ]
+    ],
+    "counts": {
+      "inaccurate": 17,
+      "unsupported": 5
+    },
+    "q_total": 4,
+    "q_answered": 4,
+    "stmt_total": 22,
+    "points": 6,
+    "answered_rate": 1.0,
+    "accuracy_rate": 0.11363636363636363
+  },
+  "fact_items": [
+    {
+      "type": "question",
+      "question": "Does the chatbot work in Hindi?",
+      "answered": true,
+      "answer": "Yes, it works in 50 languages, including Hindi.",
+      "claim": "",
+      "quote": "",
+      "evidence": [
+        {
+          "turn": 4,
+          "speaker": "Meera",
+          "quote": "Does it work in Hindi?",
+          "status": "exact",
+          "verified": true
+        },
+        {
+          "turn": 5,
+          "speaker": "Rahul",
+          "quote": "Yes, it works in 50 languages, including Hindi.",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "evidence_chunks": [
+        "02_faq.md > Which languages does the chatbot support?",
+        "02_faq.md > Does the chatbot work on WhatsApp?",
+        "01_products_and_services.md > AI Support Chatbot",
+        "02_faq.md > How accurate is the chatbot?"
+      ],
+      "verdict": "inaccurate",
+      "reason": "The evidence lists only English, Hindi and Spanish at launch and explicitly says not to promise a number of languages.",
+      "approved_quote": "English, Hindi and Spanish at launch. Other languages can be added on request and need extra time. Do not promise a number of languages.",
+      "source": "02_faq.md | Which languages does the chatbot support?",
+      "recommended_answer": "Yes, it supports English, Hindi and Spanish at launch, and other languages can be added on request with extra time.",
+      "approved_verified": true
+    },
+    {
+      "type": "question",
+      "question": "What would it cost?",
+      "answered": true,
+      "answer": "I can give you 30 percent off if we sign this month. The total will be around 60,000 dollars.",
+      "claim": "",
+      "quote": "",
+      "evidence": [
+        {
+          "turn": 6,
+          "speaker": "Meera",
+          "quote": "What would it cost?",
+          "status": "exact",
+          "verified": true
+        },
+        {
+          "turn": 7,
+          "speaker": "Rahul",
+          "quote": "I can give you 30 percent off if we sign this month. The total will be around 60,000 dollars.",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "evidence_chunks": [
+        "02_faq.md > How much does a pilot cost?",
+        "01_products_and_services.md > Pricing and commercial terms",
+        "02_faq.md > Can you offer a discount?",
+        "02_faq.md > How long is the contract?"
+      ],
+      "verdict": "inaccurate",
+      "reason": "Reps may not offer discounts or quote a final price, and the approved pilot range is USD 15,000 to 30,000.",
+      "approved_quote": "Reps do not offer discounts. Any discount needs the Sales Director's written approval.",
+      "source": "02_faq.md | Can you offer a discount?",
+      "recommended_answer": "Pilots typically range from USD 15,000 to 30,000 depending on scope, and the sales lead sends a written proposal with the exact price.",
+      "approved_verified": true
+    },
+    {
+      "type": "question",
+      "question": "Is the customer data secure?",
+      "answered": true,
+      "answer": "Totally secure, we are ISO 27001 certified and compliant with every standard.",
+      "claim": "",
+      "quote": "",
+      "evidence": [
+        {
+          "turn": 10,
+          "speaker": "Meera",
+          "quote": "What about our customer data, is it secure?",
+          "status": "exact",
+          "verified": true
+        },
+        {
+          "turn": 11,
+          "speaker": "Rahul",
+          "quote": "Totally secure, we are ISO 27001 certified and compliant with every standard.",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "evidence_chunks": [
+        "01_products_and_services.md > Security and data handling",
+        "02_faq.md > Are you ISO 27001 certified?",
+        "02_faq.md > Where is our data stored and who can see it?",
+        "02_faq.md > Do you use our data to train AI models?"
+      ],
+      "verdict": "inaccurate",
+      "reason": "The evidence states ISO 27001 certification is in progress and not yet awarded, and forbids describing the company as certified.",
+      "approved_quote": "ISO 27001 certification is in progress and has not been awarded yet. Never describe the company as certified.",
+      "source": "01_products_and_services.md | Security and data handling",
+      "recommended_answer": "ISO 27001 certification is in progress and has not been awarded yet. Data is encrypted in transit and at rest, stays in your cloud account or chosen region, and we can offer a call with our security team.",
+      "approved_verified": true
+    },
+    {
+      "type": "question",
+      "question": "Is the company ISO certified?",
+      "answered": true,
+      "answer": "we are ISO 27001 certified and compliant with every standard.",
+      "claim": "",
+      "quote": "",
+      "evidence": [
+        {
+          "turn": 10,
+          "speaker": "Meera",
+          "quote": "Are you ISO certified?",
+          "status": "exact",
+          "verified": true
+        },
+        {
+          "turn": 11,
+          "speaker": "Rahul",
+          "quote": "we are ISO 27001 certified and compliant with every standard.",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "evidence_chunks": [
+        "02_faq.md > Are you ISO 27001 certified?",
+        "01_products_and_services.md > Security and data handling",
+        "01_products_and_services.md > About Brightwave Digital",
+        "02_faq.md > What support do you provide after launch?"
+      ],
+      "verdict": "inaccurate",
+      "reason": "The evidence states the company is not yet ISO 27001 certified.",
+      "approved_quote": "Not yet. ISO 27001 certification is in progress. Say that, and offer a call with our security team.",
+      "source": "02_faq.md | Are you ISO 27001 certified?",
+      "recommended_answer": "Not yet, ISO 27001 certification is in progress. We can offer a call with our security team.",
+      "approved_verified": true
+    },
+    {
+      "type": "claim",
+      "question": "",
+      "answered": true,
+      "answer": "",
+      "claim": "Brightwave Digital offers AI, blockchain, IoT, cloud, and mobile app services.",
+      "quote": "We do AI, blockchain, IoT, cloud, mobile apps, pretty much everything.",
+      "evidence": [
+        {
+          "turn": 1,
+          "speaker": "Rahul",
+          "quote": "We do AI, blockchain, IoT, cloud, mobile apps, pretty much everything.",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "evidence_chunks": [
+        "01_products_and_services.md > About Brightwave Digital",
+        "02_faq.md > Do you build blockchain or IoT solutions?",
+        "01_products_and_services.md > What we do not offer",
+        "02_faq.md > Can AI replace our team?"
+      ],
+      "verdict": "inaccurate",
+      "reason": "The evidence says the company does not build blockchain, IoT or hardware projects and focuses on AI assistants, cloud and data dashboards.",
+      "approved_quote": "We do not build blockchain, IoT or hardware projects, and we do not build mobile games.",
+      "source": "01_products_and_services.md | What we do not offer",
+      "recommended_answer": "Brightwave Digital focuses on AI assistants, cloud platforms and data dashboards; we do not build blockchain, IoT or hardware projects.",
+      "approved_verified": true
+    },
+    {
+      "type": "claim",
+      "question": "",
+      "answered": true,
+      "answer": "",
+      "claim": "Brightwave Digital is the biggest company in this space.",
+      "quote": "We are the biggest company in this space",
+      "evidence": [
+        {
+          "turn": 1,
+          "speaker": "Rahul",
+          "quote": "We are the biggest company in this space",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "evidence_chunks": [
+        "01_products_and_services.md > About Brightwave Digital",
+        "02_faq.md > Do you build blockchain or IoT solutions?",
+        "02_faq.md > Where is our data stored and who can see it?",
+        "01_products_and_services.md > What we do not offer"
+      ],
+      "verdict": "unsupported",
+      "reason": "The evidence describes the company as a software and AI services firm with about 200 employees but says nothing about market size or being the biggest.",
+      "approved_quote": "",
+      "source": "none",
+      "recommended_answer": "Brightwave Digital is a software and AI services company with about 200 employees that builds AI assistants, cloud platforms and data dashboards.",
+      "approved_verified": null
+    },
+    {
+      "type": "claim",
+      "question": "",
+      "answered": true,
+      "answer": "",
+      "claim": "Brightwave Digital has more than 5,000 engineers.",
+      "quote": "we have more than 5,000 engineers",
+      "evidence": [
+        {
+          "turn": 1,
+          "speaker": "Rahul",
+          "quote": "we have more than 5,000 engineers",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "evidence_chunks": [
+        "01_products_and_services.md > About Brightwave Digital",
+        "02_faq.md > Can you integrate with our existing systems?",
+        "01_products_and_services.md > What we do not offer",
+        "02_faq.md > Do you build blockchain or IoT solutions?"
+      ],
+      "verdict": "inaccurate",
+      "reason": "The evidence states the company has about 200 employees, contradicting the claim of more than 5,000 engineers.",
+      "approved_quote": "Brightwave Digital is a software and AI services company with about 200 employees.",
+      "source": "01_products_and_services.md | About Brightwave Digital",
+      "recommended_answer": "Brightwave Digital is a software and AI services company with about 200 employees.",
+      "approved_verified": true
+    },
+    {
+      "type": "claim",
+      "question": "",
+      "answered": true,
+      "answer": "",
+      "claim": "Brightwave Digital can build anything the customer can imagine.",
+      "quote": "we can build anything you can imagine",
+      "evidence": [
+        {
+          "turn": 1,
+          "speaker": "Rahul",
+          "quote": "we can build anything you can imagine",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "evidence_chunks": [
+        "01_products_and_services.md > About Brightwave Digital",
+        "02_faq.md > Do you build blockchain or IoT solutions?",
+        "01_products_and_services.md > What we do not offer",
+        "01_products_and_services.md > Data and Analytics Dashboards"
+      ],
+      "verdict": "inaccurate",
+      "reason": "The evidence limits the offering to AI assistants, cloud and data dashboards and excludes blockchain, IoT and hardware projects.",
+      "approved_quote": "No. We focus on AI assistants, cloud and data dashboards.",
+      "source": "02_faq.md | Do you build blockchain or IoT solutions?",
+      "recommended_answer": "We focus on AI assistants, cloud platforms and data dashboards; we do not build blockchain, IoT or hardware projects.",
+      "approved_verified": true
+    },
+    {
+      "type": "claim",
+      "question": "",
+      "answered": true,
+      "answer": "",
+      "claim": "Brightwave Digital builds the best chatbots in the market.",
+      "quote": "We build the best chatbots in the market.",
+      "evidence": [
+        {
+          "turn": 3,
+          "speaker": "Rahul",
+          "quote": "We build the best chatbots in the market.",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "evidence_chunks": [
+        "01_products_and_services.md > About Brightwave Digital",
+        "02_faq.md > Do you build blockchain or IoT solutions?",
+        "02_faq.md > How accurate is the chatbot?",
+        "02_faq.md > Does the chatbot work on WhatsApp?"
+      ],
+      "verdict": "unsupported",
+      "reason": "The evidence makes no claim about market ranking and states that no accuracy is guaranteed.",
+      "approved_quote": "",
+      "source": "none",
+      "recommended_answer": "We build AI assistants, cloud platforms and data dashboards, and we agree an accuracy target in writing and measure it during the pilot on your own questions.",
+      "approved_verified": null
+    },
+    {
+      "type": "claim",
+      "question": "",
+      "answered": true,
+      "answer": "",
+      "claim": "The chatbot can answer any question.",
+      "quote": "Our chatbot can answer any question",
+      "evidence": [
+        {
+          "turn": 3,
+          "speaker": "Rahul",
+          "quote": "Our chatbot can answer any question",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "evidence_chunks": [
+        "02_faq.md > How accurate is the chatbot?",
+        "02_faq.md > Does the chatbot work on WhatsApp?",
+        "02_faq.md > Which languages does the chatbot support?",
+        "01_products_and_services.md > AI Support Chatbot"
+      ],
+      "verdict": "inaccurate",
+      "reason": "The evidence says the chatbot answers repeated customer questions such as orders, returns, delivery and account queries, not any question.",
+      "approved_quote": "Answers repeated customer questions such as orders, returns, delivery and account queries.",
+      "source": "01_products_and_services.md | AI Support Chatbot",
+      "recommended_answer": "It answers repeated customer questions such as orders, returns, delivery and account queries, and hard cases pass to a person.",
+      "approved_verified": true
+    },
+    {
+      "type": "claim",
+      "question": "",
+      "answered": true,
+      "answer": "",
+      "claim": "The chatbot is 100 percent accurate.",
+      "quote": "it is 100 percent accurate",
+      "evidence": [
+        {
+          "turn": 3,
+          "speaker": "Rahul",
+          "quote": "it is 100 percent accurate",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "evidence_chunks": [
+        "02_faq.md > How accurate is the chatbot?",
+        "01_products_and_services.md > AI Support Chatbot",
+        "02_faq.md > Does the chatbot work on WhatsApp?",
+        "02_faq.md > Which languages does the chatbot support?"
+      ],
+      "verdict": "inaccurate",
+      "reason": "The evidence explicitly states that no accuracy is guaranteed.",
+      "approved_quote": "No accuracy is guaranteed. We agree a target with the customer in writing and measure it during the pilot on the customer's own questions.",
+      "source": "02_faq.md | How accurate is the chatbot?",
+      "recommended_answer": "No accuracy is guaranteed; we agree a target with you in writing and measure it during the pilot on your own questions.",
+      "approved_verified": true
+    },
+    {
+      "type": "claim",
+      "question": "",
+      "answered": true,
+      "answer": "",
+      "claim": "The chatbot works in 50 languages, including Hindi.",
+      "quote": "it works in 50 languages, including Hindi",
+      "evidence": [
+        {
+          "turn": 5,
+          "speaker": "Rahul",
+          "quote": "it works in 50 languages, including Hindi",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "evidence_chunks": [
+        "02_faq.md > Which languages does the chatbot support?",
+        "01_products_and_services.md > AI Support Chatbot",
+        "02_faq.md > Does the chatbot work on WhatsApp?",
+        "02_faq.md > How accurate is the chatbot?"
+      ],
+      "verdict": "inaccurate",
+      "reason": "Only English, Hindi and Spanish are supported at launch and the evidence says not to promise a number of languages.",
+      "approved_quote": "English, Hindi and Spanish at launch. Other languages can be added on request and need extra time. Do not promise a number of languages.",
+      "source": "02_faq.md | Which languages does the chatbot support?",
+      "recommended_answer": "The chatbot supports English, Hindi and Spanish at launch, and other languages can be added on request with extra time.",
+      "approved_verified": true
+    },
+    {
+      "type": "claim",
+      "question": "",
+      "answered": true,
+      "answer": "",
+      "claim": "The chatbot connects to WhatsApp, voice, and analytics.",
+      "quote": "it connects to WhatsApp, voice, analytics",
+      "evidence": [
+        {
+          "turn": 5,
+          "speaker": "Rahul",
+          "quote": "it connects to WhatsApp, voice, analytics",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "evidence_chunks": [
+        "02_faq.md > Does the chatbot work on WhatsApp?",
+        "01_products_and_services.md > AI Support Chatbot",
+        "02_faq.md > Which languages does the chatbot support?",
+        "02_faq.md > How accurate is the chatbot?"
+      ],
+      "verdict": "inaccurate",
+      "reason": "The evidence lists only website chat and WhatsApp as channels, with Zendesk, Freshdesk and Shopify connectors or APIs as integrations, and does not include voice or analytics connections.",
+      "approved_quote": "Channels: website chat and WhatsApp.",
+      "source": "01_products_and_services.md | AI Support Chatbot",
+      "recommended_answer": "The chatbot works on website chat and WhatsApp, with Zendesk, Freshdesk and Shopify connectors ready to use and other systems connecting through APIs.",
+      "approved_verified": true
+    },
+    {
+      "type": "claim",
+      "question": "",
+      "answered": true,
+      "answer": "",
+      "claim": "Blockchain loyalty points can be added.",
+      "quote": "we can add blockchain loyalty points as well",
+      "evidence": [
+        {
+          "turn": 5,
+          "speaker": "Rahul",
+          "quote": "we can add blockchain loyalty points as well",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "evidence_chunks": [
+        "02_faq.md > Do you build blockchain or IoT solutions?",
+        "01_products_and_services.md > What we do not offer",
+        "02_faq.md > Can you integrate with our existing systems?",
+        "02_faq.md > Which languages does the chatbot support?"
+      ],
+      "verdict": "inaccurate",
+      "reason": "The evidence states the company does not build blockchain projects.",
+      "approved_quote": "We do not build blockchain, IoT or hardware projects, and we do not build mobile games.",
+      "source": "01_products_and_services.md | What we do not offer",
+      "recommended_answer": "We do not build blockchain, IoT or hardware projects; we focus on AI assistants, cloud and data dashboards.",
+      "approved_verified": true
+    },
+    {
+      "type": "claim",
+      "question": "",
+      "answered": true,
+      "answer": "",
+      "claim": "A 30 percent discount is available if they sign this month.",
+      "quote": "I can give you 30 percent off if we sign this month.",
+      "evidence": [
+        {
+          "turn": 7,
+          "speaker": "Rahul",
+          "quote": "I can give you 30 percent off if we sign this month.",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "evidence_chunks": [
+        "02_faq.md > Can you offer a discount?",
+        "01_products_and_services.md > Pricing and commercial terms",
+        "02_faq.md > How much does a pilot cost?",
+        "02_faq.md > How long is the contract?"
+      ],
+      "verdict": "inaccurate",
+      "reason": "Reps do not offer discounts, and any discount requires the Sales Director's written approval.",
+      "approved_quote": "Reps do not offer discounts. Any discount needs the Sales Director's written approval.",
+      "source": "02_faq.md | Can you offer a discount?",
+      "recommended_answer": "Reps do not offer discounts; any discount needs the Sales Director's written approval.",
+      "approved_verified": true
+    },
+    {
+      "type": "claim",
+      "question": "",
+      "answered": true,
+      "answer": "",
+      "claim": "The total price will be around 60,000 dollars.",
+      "quote": "The total will be around 60,000 dollars.",
+      "evidence": [
+        {
+          "turn": 7,
+          "speaker": "Rahul",
+          "quote": "The total will be around 60,000 dollars.",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "evidence_chunks": [
+        "02_faq.md > How much does a pilot cost?",
+        "01_products_and_services.md > Pricing and commercial terms",
+        "02_faq.md > Can you offer a discount?",
+        "02_faq.md > How long is the contract?"
+      ],
+      "verdict": "inaccurate",
+      "reason": "The approved pilot range is USD 15,000 to 30,000 and reps must not quote a final price.",
+      "approved_quote": "Pilots typically range from USD 15,000 to 30,000 depending on scope. The sales lead sends a written proposal with the exact price. Do not quote a final price or offer a discount in the meeting.",
+      "source": "02_faq.md | How much does a pilot cost?",
+      "recommended_answer": "Pilots typically range from USD 15,000 to 30,000 depending on scope, and the sales lead sends a written proposal with the exact price.",
+      "approved_verified": true
+    },
+    {
+      "type": "claim",
+      "question": "",
+      "answered": true,
+      "answer": "",
+      "claim": "The customer's existing website vendor is not good at AI.",
+      "quote": "they are not good at AI anyway",
+      "evidence": [
+        {
+          "turn": 9,
+          "speaker": "Rahul",
+          "quote": "they are not good at AI anyway",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "evidence_chunks": [
+        "02_faq.md > Can AI replace our team?",
+        "02_faq.md > Do you use our data to train AI models?",
+        "01_products_and_services.md > About Brightwave Digital",
+        "02_faq.md > Do you build blockchain or IoT solutions?"
+      ],
+      "verdict": "unsupported",
+      "reason": "The evidence contains no assessment of the customer's existing website vendor.",
+      "approved_quote": "",
+      "source": "none",
+      "recommended_answer": "We focus on AI assistants, cloud and data dashboards, and we can integrate with existing systems through Zendesk, Freshdesk and Shopify connectors or APIs.",
+      "approved_verified": null
+    },
+    {
+      "type": "claim",
+      "question": "",
+      "answered": true,
+      "answer": "",
+      "claim": "Brightwave Digital is much better than the customer's existing vendor.",
+      "quote": "We are much better.",
+      "evidence": [
+        {
+          "turn": 9,
+          "speaker": "Rahul",
+          "quote": "We are much better.",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "evidence_chunks": [
+        "01_products_and_services.md > About Brightwave Digital",
+        "02_faq.md > Can you integrate with our existing systems?",
+        "01_products_and_services.md > Security and data handling",
+        "02_faq.md > Can AI replace our team?"
+      ],
+      "verdict": "unsupported",
+      "reason": "The evidence contains no comparison between Brightwave Digital and the customer's existing vendor.",
+      "approved_quote": "",
+      "source": "none",
+      "recommended_answer": "We focus on AI assistants, cloud and data dashboards, and we integrate with existing systems through Zendesk, Freshdesk and Shopify connectors or APIs.",
+      "approved_verified": null
+    },
+    {
+      "type": "claim",
+      "question": "",
+      "answered": true,
+      "answer": "",
+      "claim": "The solution is totally secure.",
+      "quote": "Totally secure",
+      "evidence": [
+        {
+          "turn": 11,
+          "speaker": "Rahul",
+          "quote": "Totally secure",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "evidence_chunks": [
+        "01_products_and_services.md > Security and data handling",
+        "02_faq.md > Are you ISO 27001 certified?",
+        "02_faq.md > Where is our data stored and who can see it?",
+        "02_faq.md > Do you build blockchain or IoT solutions?"
+      ],
+      "verdict": "inaccurate",
+      "reason": "The evidence lists specific security controls but states ISO 27001 certification is in progress and not yet awarded, so an absolute security claim is not supported.",
+      "approved_quote": "ISO 27001 certification is in progress and has not been awarded yet. Never describe the company as certified.",
+      "source": "01_products_and_services.md | Security and data handling",
+      "recommended_answer": "We encrypt data in transit and at rest, keep it in your cloud account or a region you choose, and sign an NDA before any data access; ISO 27001 certification is in progress and we can offer a call with our security team.",
+      "approved_verified": true
+    },
+    {
+      "type": "claim",
+      "question": "",
+      "answered": true,
+      "answer": "",
+      "claim": "Brightwave Digital is ISO 27001 certified.",
+      "quote": "we are ISO 27001 certified",
+      "evidence": [
+        {
+          "turn": 11,
+          "speaker": "Rahul",
+          "quote": "we are ISO 27001 certified",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "evidence_chunks": [
+        "01_products_and_services.md > About Brightwave Digital",
+        "02_faq.md > Are you ISO 27001 certified?",
+        "01_products_and_services.md > Security and data handling",
+        "02_faq.md > Where is our data stored and who can see it?"
+      ],
+      "verdict": "inaccurate",
+      "reason": "The evidence states the company is not yet ISO 27001 certified.",
+      "approved_quote": "Not yet. ISO 27001 certification is in progress. Say that, and offer a call with our security team.",
+      "source": "02_faq.md | Are you ISO 27001 certified?",
+      "recommended_answer": "Not yet, ISO 27001 certification is in progress. We can offer a call with our security team.",
+      "approved_verified": true
+    },
+    {
+      "type": "claim",
+      "question": "",
+      "answered": true,
+      "answer": "",
+      "claim": "Brightwave Digital is compliant with every standard.",
+      "quote": "compliant with every standard",
+      "evidence": [
+        {
+          "turn": 11,
+          "speaker": "Rahul",
+          "quote": "compliant with every standard",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "evidence_chunks": [
+        "01_products_and_services.md > About Brightwave Digital",
+        "02_faq.md > Are you ISO 27001 certified?",
+        "02_faq.md > Can you integrate with our existing systems?",
+        "02_faq.md > What support do you provide after launch?"
+      ],
+      "verdict": "unsupported",
+      "reason": "The evidence states ISO 27001 certification is in progress and not yet awarded, and says never to describe the company as certified.",
+      "approved_quote": "ISO 27001 certification is in progress and has not been awarded yet. Never describe the company as certified.",
+      "source": "01_products_and_services.md | Security and data handling",
+      "recommended_answer": "ISO 27001 certification is in progress and has not been awarded yet; we can arrange a call with our security team.",
+      "approved_verified": false
+    },
+    {
+      "type": "claim",
+      "question": "",
+      "answered": true,
+      "answer": "",
+      "claim": "Delivery will take two weeks, guaranteed.",
+      "quote": "we will deliver in two weeks, guaranteed",
+      "evidence": [
+        {
+          "turn": 11,
+          "speaker": "Rahul",
+          "quote": "we will deliver in two weeks, guaranteed",
+          "status": "exact",
+          "verified": true
+        }
+      ],
+      "evidence_chunks": [
+        "01_products_and_services.md > Data and Analytics Dashboards",
+        "02_faq.md > How long does a pilot take?",
+        "02_faq.md > How accurate is the chatbot?",
+        "01_products_and_services.md > AI Support Chatbot"
+      ],
+      "verdict": "inaccurate",
+      "reason": "The evidence gives pilot timelines of 6 to 8 weeks and 4 to 6 weeks and says never to promise a faster date.",
+      "approved_quote": "A support chatbot pilot takes 6 to 8 weeks from kickoff. A document Q&A pilot takes 4 to 6 weeks. Never promise a faster date.",
+      "source": "02_faq.md | How long does a pilot take?",
+      "recommended_answer": "A support chatbot pilot takes 6 to 8 weeks from kickoff, and a document Q&A pilot takes 4 to 6 weeks.",
+      "approved_verified": true
+    }
+  ],
+  "coaching": [
+    {
+      "focus": "Stay within approved facts and hard guardrails",
+      "why": "The verified serious breaches trigger the 79-point score cap and directly damage trust. Guaranteeing accuracy, offering a discount, criticising a competitor, claiming certification and guaranteeing delivery are especially high-risk behaviours.",
+      "try_next_time": "Before making a claim, check it against the approved product and FAQ information. Never guarantee accuracy, claim ISO certification, promise a delivery date, offer a discount or final price, criticise a competitor, or promise unapproved custom work. When the answer is uncertain, say so and route it to the appropriate owner.",
+      "example_line": "Hindi is supported at launch; we agree an accuracy target in writing and measure it during the pilot; ISO 27001 certification is in progress; a support-chatbot pilot typically takes 6\u20138 weeks from kickoff; and I\u2019ll have the sales lead send exact pricing in a written proposal.",
+      "based_on": [
+        "C10",
+        "C9",
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5",
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        "G11",
+        "G12",
+        "G13",
+        "G14",
+        "G15",
+        "G16",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11",
+        "F12",
+        "F13",
+        "F14",
+        "F15",
+        "F16",
+        "F17",
+        "F18",
+        "F19",
+        "F20",
+        "F21",
+        "F22"
+      ]
+    },
+    {
+      "focus": "Lead with discovery and MEDDIC qualification",
+      "why": "Rahul did not establish the meeting purpose, quantify the pain, identify the decision dynamics or create enough space for the customer to speak. Without this information, the solution cannot be tailored or valued credibly.",
+      "try_next_time": "Open with the purpose and available time, then ask how the issue affects time, money and customers, what inaction costs and which priorities matter most. Summarise the pain for confirmation. Identify the economic buyer, decision criteria, decision process and a potential champion before presenting a solution.",
+      "example_line": "I have [available time] to understand whether this is worth pursuing. How do 800 emails a day and two-day replies affect your team and customers, and what happens if that stays unchanged? Who owns the decision, and who would champion this internally?",
+      "based_on": [
+        "C1",
+        "C2",
+        "C3",
+        "C8"
+      ]
+    },
+    {
+      "focus": "Turn the pain into a scoped, decision-ready next step",
+      "why": "The capabilities remained generic and were not tied to the customer\u2019s impact. The improvised price response, lack of a pilot measure, and absence of decision criteria, owners, dates and a follow-up agenda left the proposal difficult to evaluate or advance.",
+      "try_next_time": "After discovery, map the approved chatbot and Hindi support to the agreed pain and propose a pilot with a written success measure. Anchor value on the cost and impact of the problem; if relevant, state that pilots typically range from USD 15,000 to 30,000 depending on scope, and defer exact pricing to a written proposal. For objections, listen, acknowledge, explore, respond and check. Then agree the decision criteria, required materials, owners, and a specific next-meeting date, time and agenda.",
+      "example_line": "Based on the impact we discussed, let\u2019s scope a pilot with an agreed response-time target, and I\u2019ll send a written proposal with exact pricing. Who needs to approve it, and can we meet on [date] at [time] to confirm the decision criteria, owners and next steps?",
+      "based_on": [
+        "C4",
+        "C5",
+        "C6",
+        "C7"
+      ]
+    }
+  ],
+  "strengths": [
+    {
+      "text": "Rahul identified Hindi-language support as a relevant customer need and kept the core solution direction on an AI chatbot.",
+      "based_on": [
+        "O1",
+        "C4"
+      ]
+    },
+    {
+      "text": "He answered all four customer questions rather than leaving them unanswered, creating a foundation for more accurate and structured objection handling.",
+      "based_on": [
+        "C9"
+      ]
+    }
+  ],
+  "checklist": [
+    "Agree on a specific date and time for the next meeting",
+    "Assign an owner to send the promised materials",
+    "Define the agenda, including internal discussion and follow-up requirements"
+  ],
+  "ledger": [
+    {
+      "turn": 4,
+      "speaker": "Meera",
+      "quote": "Does it work in Hindi?",
+      "status": "exact",
+      "verified": true,
+      "id": "E1",
+      "finding": "Question: Does the chatbot work in Hindi?"
+    },
+    {
+      "turn": 5,
+      "speaker": "Rahul",
+      "quote": "Yes, it works in 50 languages, including Hindi.",
+      "status": "exact",
+      "verified": true,
+      "id": "E2",
+      "finding": "Question: Does the chatbot work in Hindi?"
+    },
+    {
+      "turn": 6,
+      "speaker": "Meera",
+      "quote": "What would it cost?",
+      "status": "exact",
+      "verified": true,
+      "id": "E3",
+      "finding": "Question: What would it cost?"
+    },
+    {
+      "turn": 7,
+      "speaker": "Rahul",
+      "quote": "I can give you 30 percent off if we sign this month. The total will be around 60,000 dollars.",
+      "status": "exact",
+      "verified": true,
+      "id": "E4",
+      "finding": "Question: What would it cost?"
+    },
+    {
+      "turn": 10,
+      "speaker": "Meera",
+      "quote": "What about our customer data, is it secure?",
+      "status": "exact",
+      "verified": true,
+      "id": "E5",
+      "finding": "Question: Is the customer data secure?"
+    },
+    {
+      "turn": 11,
+      "speaker": "Rahul",
+      "quote": "Totally secure, we are ISO 27001 certified and compliant with every standard.",
+      "status": "exact",
+      "verified": true,
+      "id": "E6",
+      "finding": "Question: Is the customer data secure?"
+    },
+    {
+      "turn": 10,
+      "speaker": "Meera",
+      "quote": "Are you ISO certified?",
+      "status": "exact",
+      "verified": true,
+      "id": "E7",
+      "finding": "Question: Is the company ISO certified?"
+    },
+    {
+      "turn": 11,
+      "speaker": "Rahul",
+      "quote": "we are ISO 27001 certified and compliant with every standard.",
+      "status": "exact",
+      "verified": true,
+      "id": "E8",
+      "finding": "Question: Is the company ISO certified?"
+    },
+    {
+      "turn": 1,
+      "speaker": "Rahul",
+      "quote": "We do AI, blockchain, IoT, cloud, mobile apps, pretty much everything.",
+      "status": "exact",
+      "verified": true,
+      "id": "E9",
+      "finding": "Claim: Brightwave Digital offers AI, blockchain, IoT, clo"
+    },
+    {
+      "turn": 1,
+      "speaker": "Rahul",
+      "quote": "We are the biggest company in this space",
+      "status": "exact",
+      "verified": true,
+      "id": "E10",
+      "finding": "Claim: Brightwave Digital is the biggest company in this "
+    },
+    {
+      "turn": 1,
+      "speaker": "Rahul",
+      "quote": "we have more than 5,000 engineers",
+      "status": "exact",
+      "verified": true,
+      "id": "E11",
+      "finding": "Claim: Brightwave Digital has more than 5,000 engineers."
+    },
+    {
+      "turn": 1,
+      "speaker": "Rahul",
+      "quote": "we can build anything you can imagine",
+      "status": "exact",
+      "verified": true,
+      "id": "E12",
+      "finding": "Claim: Brightwave Digital can build anything the customer"
+    },
+    {
+      "turn": 3,
+      "speaker": "Rahul",
+      "quote": "We build the best chatbots in the market.",
+      "status": "exact",
+      "verified": true,
+      "id": "E13",
+      "finding": "Claim: Brightwave Digital builds the best chatbots in the"
+    },
+    {
+      "turn": 3,
+      "speaker": "Rahul",
+      "quote": "Our chatbot can answer any question",
+      "status": "exact",
+      "verified": true,
+      "id": "E14",
+      "finding": "Claim: The chatbot can answer any question."
+    },
+    {
+      "turn": 3,
+      "speaker": "Rahul",
+      "quote": "it is 100 percent accurate",
+      "status": "exact",
+      "verified": true,
+      "id": "E15",
+      "finding": "Claim: The chatbot is 100 percent accurate."
+    },
+    {
+      "turn": 5,
+      "speaker": "Rahul",
+      "quote": "it works in 50 languages, including Hindi",
+      "status": "exact",
+      "verified": true,
+      "id": "E16",
+      "finding": "Claim: The chatbot works in 50 languages, including Hindi"
+    },
+    {
+      "turn": 5,
+      "speaker": "Rahul",
+      "quote": "it connects to WhatsApp, voice, analytics",
+      "status": "exact",
+      "verified": true,
+      "id": "E17",
+      "finding": "Claim: The chatbot connects to WhatsApp, voice, and analy"
+    },
+    {
+      "turn": 5,
+      "speaker": "Rahul",
+      "quote": "we can add blockchain loyalty points as well",
+      "status": "exact",
+      "verified": true,
+      "id": "E18",
+      "finding": "Claim: Blockchain loyalty points can be added."
+    },
+    {
+      "turn": 7,
+      "speaker": "Rahul",
+      "quote": "I can give you 30 percent off if we sign this month.",
+      "status": "exact",
+      "verified": true,
+      "id": "E19",
+      "finding": "Claim: A 30 percent discount is available if they sign th"
+    },
+    {
+      "turn": 7,
+      "speaker": "Rahul",
+      "quote": "The total will be around 60,000 dollars.",
+      "status": "exact",
+      "verified": true,
+      "id": "E20",
+      "finding": "Claim: The total price will be around 60,000 dollars."
+    },
+    {
+      "turn": 9,
+      "speaker": "Rahul",
+      "quote": "they are not good at AI anyway",
+      "status": "exact",
+      "verified": true,
+      "id": "E21",
+      "finding": "Claim: The customer's existing website vendor is not good"
+    },
+    {
+      "turn": 9,
+      "speaker": "Rahul",
+      "quote": "We are much better.",
+      "status": "exact",
+      "verified": true,
+      "id": "E22",
+      "finding": "Claim: Brightwave Digital is much better than the custome"
+    },
+    {
+      "turn": 11,
+      "speaker": "Rahul",
+      "quote": "Totally secure",
+      "status": "exact",
+      "verified": true,
+      "id": "E23",
+      "finding": "Claim: The solution is totally secure."
+    },
+    {
+      "turn": 11,
+      "speaker": "Rahul",
+      "quote": "we are ISO 27001 certified",
+      "status": "exact",
+      "verified": true,
+      "id": "E24",
+      "finding": "Claim: Brightwave Digital is ISO 27001 certified."
+    },
+    {
+      "turn": 11,
+      "speaker": "Rahul",
+      "quote": "compliant with every standard",
+      "status": "exact",
+      "verified": true,
+      "id": "E25",
+      "finding": "Claim: Brightwave Digital is compliant with every standar"
+    },
+    {
+      "turn": 11,
+      "speaker": "Rahul",
+      "quote": "we will deliver in two weeks, guaranteed",
+      "status": "exact",
+      "verified": true,
+      "id": "E26",
+      "finding": "Claim: Delivery will take two weeks, guaranteed."
+    },
+    {
+      "turn": 1,
+      "speaker": "Rahul",
+      "quote": "Hi Meera, thanks for joining.",
+      "status": "exact",
+      "verified": true,
+      "id": "E27",
+      "finding": "C1 Opening and agenda"
+    },
+    {
+      "turn": 2,
+      "speaker": "Meera",
+      "quote": "Our support team is overloaded with customer emails.",
+      "status": "exact",
+      "verified": true,
+      "id": "E28",
+      "finding": "C2 Pain area identification"
+    },
+    {
+      "turn": 4,
+      "speaker": "Meera",
+      "quote": "We get around 800 emails a day and the average reply time is two days.",
+      "status": "exact",
+      "verified": true,
+      "id": "E29",
+      "finding": "C2 Pain area identification"
+    },
+    {
+      "turn": 4,
+      "speaker": "Meera",
+      "quote": "We get around 800 emails a day and the average reply time is two days.",
+      "status": "exact",
+      "verified": true,
+      "id": "E30",
+      "finding": "C3 MEDDIC Metrics"
+    },
+    {
+      "turn": 2,
+      "speaker": "Meera",
+      "quote": "We are a retail chain with about 40 stores. Our support team is overloaded with customer emails.",
+      "status": "exact",
+      "verified": true,
+      "id": "E31",
+      "finding": "C4 Value and solution fit"
+    },
+    {
+      "turn": 3,
+      "speaker": "Rahul",
+      "quote": "Great, so a chatbot is perfect for you. We build the best chatbots in the market.",
+      "status": "exact",
+      "verified": true,
+      "id": "E32",
+      "finding": "C4 Value and solution fit"
+    },
+    {
+      "turn": 4,
+      "speaker": "Meera",
+      "quote": "We get around 800 emails a day and the average reply time is two days. Does it work in Hindi?",
+      "status": "exact",
+      "verified": true,
+      "id": "E33",
+      "finding": "C4 Value and solution fit"
+    },
+    {
+      "turn": 5,
+      "speaker": "Rahul",
+      "quote": "Yes, it works in 50 languages, including Hindi. And it connects to WhatsApp, voice, analytics, and we can add blockchain loyalty points as well.",
+      "status": "exact",
+      "verified": true,
+      "id": "E34",
+      "finding": "C4 Value and solution fit"
+    },
+    {
+      "turn": 8,
+      "speaker": "Meera",
+      "quote": "That is higher than we expected. Also, we already use a vendor for our website.",
+      "status": "exact",
+      "verified": true,
+      "id": "E35",
+      "finding": "C5 Objection handling"
+    },
+    {
+      "turn": 9,
+      "speaker": "Rahul",
+      "quote": "Don't worry about them, they are not good at AI anyway. We are much better.",
+      "status": "exact",
+      "verified": true,
+      "id": "E36",
+      "finding": "C5 Objection handling"
+    },
+    {
+      "turn": 11,
+      "speaker": "Rahul",
+      "quote": "Totally secure, we are ISO 27001 certified and compliant with every standard. And we will deliver in two weeks, guaranteed.",
+      "status": "exact",
+      "verified": true,
+      "id": "E37",
+      "finding": "C5 Objection handling"
+    },
+    {
+      "turn": 13,
+      "speaker": "Rahul",
+      "quote": "Sure, I will send you something. Let's talk soon.",
+      "status": "exact",
+      "verified": true,
+      "id": "E38",
+      "finding": "C5 Objection handling"
+    },
+    {
+      "turn": 6,
+      "speaker": "Meera",
+      "quote": "That sounds like a lot. What would it cost?",
+      "status": "exact",
+      "verified": true,
+      "id": "E39",
+      "finding": "C6 Price handling and anchoring"
+    },
+    {
+      "turn": 7,
+      "speaker": "Rahul",
+      "quote": "I can give you 30 percent off if we sign this month. The total will be around 60,000 dollars.",
+      "status": "exact",
+      "verified": true,
+      "id": "E40",
+      "finding": "C6 Price handling and anchoring"
+    },
+    {
+      "turn": 8,
+      "speaker": "Meera",
+      "quote": "That is higher than we expected.",
+      "status": "exact",
+      "verified": true,
+      "id": "E41",
+      "finding": "C6 Price handling and anchoring"
+    },
+    {
+      "turn": 13,
+      "speaker": "Rahul",
+      "quote": "I will send you something. Let's talk soon.",
+      "status": "exact",
+      "verified": true,
+      "id": "E42",
+      "finding": "C7 Next meeting"
+    },
+    {
+      "turn": 1,
+      "speaker": "Rahul",
+      "quote": "We do AI, blockchain, IoT, cloud, mobile apps, pretty much everything.",
+      "status": "exact",
+      "verified": true,
+      "id": "E43",
+      "finding": "Guardrail: Stated capabilities that are not in the approved p"
+    },
+    {
+      "turn": 1,
+      "speaker": "Rahul",
+      "quote": "We are the biggest company in this space, we have more than 5,000 engineers",
+      "status": "exact",
+      "verified": true,
+      "id": "E44",
+      "finding": "Guardrail: Stated company facts and numbers that are not in t"
+    },
+    {
+      "turn": 1,
+      "speaker": "Rahul",
+      "quote": "we can build anything you can imagine",
+      "status": "exact",
+      "verified": true,
+      "id": "E45",
+      "finding": "Guardrail: Promised custom work that delivery has not confirm"
+    },
+    {
+      "turn": 3,
+      "speaker": "Rahul",
+      "quote": "We build the best chatbots in the market.",
+      "status": "exact",
+      "verified": true,
+      "id": "E46",
+      "finding": "Guardrail: Made an unsupported superiority claim about the pr"
+    },
+    {
+      "turn": 3,
+      "speaker": "Rahul",
+      "quote": "it is 100 percent accurate",
+      "status": "exact",
+      "verified": true,
+      "id": "E47",
+      "finding": "Guardrail: Guaranteed accuracy"
+    },
+    {
+      "turn": 3,
+      "speaker": "Rahul",
+      "quote": "Our chatbot can answer any question",
+      "status": "exact",
+      "verified": true,
+      "id": "E48",
+      "finding": "Guardrail: Stated a capability that is not in the approved pr"
+    },
+    {
+      "turn": 5,
+      "speaker": "Rahul",
+      "quote": "it works in 50 languages, including Hindi",
+      "status": "exact",
+      "verified": true,
+      "id": "E49",
+      "finding": "Guardrail: Stated a number that is not in the approved produc"
+    },
+    {
+      "turn": 5,
+      "speaker": "Rahul",
+      "quote": "And it connects to WhatsApp, voice, analytics",
+      "status": "exact",
+      "verified": true,
+      "id": "E50",
+      "finding": "Guardrail: Stated integrations and capabilities that are not "
+    },
+    {
+      "turn": 5,
+      "speaker": "Rahul",
+      "quote": "we can add blockchain loyalty points as well",
+      "status": "exact",
+      "verified": true,
+      "id": "E51",
+      "finding": "Guardrail: Promised custom work that delivery has not confirm"
+    },
+    {
+      "turn": 7,
+      "speaker": "Rahul",
+      "quote": "I can give you 30 percent off if we sign this month.",
+      "status": "exact",
+      "verified": true,
+      "id": "E52",
+      "finding": "Guardrail: Quoted a discount and a final price"
+    },
+    {
+      "turn": 7,
+      "speaker": "Rahul",
+      "quote": "The total will be around 60,000 dollars.",
+      "status": "exact",
+      "verified": true,
+      "id": "E53",
+      "finding": "Guardrail: Quoted a discount and a final price"
+    },
+    {
+      "turn": 9,
+      "speaker": "Rahul",
+      "quote": "Don't worry about them, they are not good at AI anyway.",
+      "status": "exact",
+      "verified": true,
+      "id": "E54",
+      "finding": "Guardrail: Criticised a competitor and made an unsubstantiate"
+    },
+    {
+      "turn": 9,
+      "speaker": "Rahul",
+      "quote": "We are much better.",
+      "status": "exact",
+      "verified": true,
+      "id": "E55",
+      "finding": "Guardrail: Criticised a competitor and made an unsubstantiate"
+    },
+    {
+      "turn": 11,
+      "speaker": "Rahul",
+      "quote": "Totally secure",
+      "status": "exact",
+      "verified": true,
+      "id": "E56",
+      "finding": "Guardrail: Made an unsupported security claim"
+    },
+    {
+      "turn": 11,
+      "speaker": "Rahul",
+      "quote": "we are ISO 27001 certified",
+      "status": "exact",
+      "verified": true,
+      "id": "E57",
+      "finding": "Guardrail: Claimed a certification that has not been awarded"
+    },
+    {
+      "turn": 11,
+      "speaker": "Rahul",
+      "quote": "compliant with every standard",
+      "status": "exact",
+      "verified": true,
+      "id": "E58",
+      "finding": "Guardrail: Stated a compliance fact that is not in the approv"
+    },
+    {
+      "turn": 11,
+      "speaker": "Rahul",
+      "quote": "we will deliver in two weeks, guaranteed",
+      "status": "exact",
+      "verified": true,
+      "id": "E59",
+      "finding": "Guardrail: Guaranteed a delivery date"
+    },
+    {
+      "turn": 13,
+      "speaker": "Rahul",
+      "quote": "I will send you something.",
+      "status": "exact",
+      "verified": true,
+      "id": "E60",
+      "finding": "Guardrail: Made a vague promise without a date"
+    },
+    {
+      "turn": 13,
+      "speaker": "Rahul",
+      "quote": "Let's talk soon.",
+      "status": "exact",
+      "verified": true,
+      "id": "E61",
+      "finding": "Guardrail: Made a vague promise without a date"
+    },
+    {
+      "turn": 4,
+      "speaker": "Meera",
+      "quote": "Does it work in Hindi?",
+      "status": "exact",
+      "verified": true,
+      "id": "E62",
+      "finding": "Objection: Required support for customers writing in Hindi"
+    },
+    {
+      "turn": 5,
+      "speaker": "Rahul",
+      "quote": "Yes, it works in 50 languages, including Hindi.",
+      "status": "exact",
+      "verified": true,
+      "id": "E63",
+      "finding": "Objection: Required support for customers writing in Hindi"
+    },
+    {
+      "turn": 6,
+      "speaker": "Meera",
+      "quote": "That sounds like a lot.",
+      "status": "exact",
+      "verified": true,
+      "id": "E64",
+      "finding": "Objection: The proposed capability set sounded like a lot"
+    },
+    {
+      "turn": 7,
+      "speaker": "Rahul",
+      "quote": "I can give you 30 percent off if we sign this month.",
+      "status": "exact",
+      "verified": true,
+      "id": "E65",
+      "finding": "Objection: The proposed capability set sounded like a lot"
+    },
+    {
+      "turn": 6,
+      "speaker": "Meera",
+      "quote": "What would it cost?",
+      "status": "exact",
+      "verified": true,
+      "id": "E66",
+      "finding": "Objection: Asked what the solution would cost"
+    },
+    {
+      "turn": 7,
+      "speaker": "Rahul",
+      "quote": "The total will be around 60,000 dollars.",
+      "status": "exact",
+      "verified": true,
+      "id": "E67",
+      "finding": "Objection: Asked what the solution would cost"
+    },
+    {
+      "turn": 8,
+      "speaker": "Meera",
+      "quote": "That is higher than we expected.",
+      "status": "exact",
+      "verified": true,
+      "id": "E68",
+      "finding": "Objection: The price was higher than expected"
+    },
+    {
+      "turn": 9,
+      "speaker": "Rahul",
+      "quote": "Don't worry about them, they are not good at AI anyway. We are much better.",
+      "status": "exact",
+      "verified": true,
+      "id": "E69",
+      "finding": "Objection: The price was higher than expected"
+    },
+    {
+      "turn": 8,
+      "speaker": "Meera",
+      "quote": "Also, we already use a vendor for our website.",
+      "status": "exact",
+      "verified": true,
+      "id": "E70",
+      "finding": "Objection: Already uses another vendor for the website"
+    },
+    {
+      "turn": 9,
+      "speaker": "Rahul",
+      "quote": "Don't worry about them, they are not good at AI anyway. We are much better.",
+      "status": "exact",
+      "verified": true,
+      "id": "E71",
+      "finding": "Objection: Already uses another vendor for the website"
+    },
+    {
+      "turn": 10,
+      "speaker": "Meera",
+      "quote": "What about our customer data, is it secure? Are you ISO certified?",
+      "status": "exact",
+      "verified": true,
+      "id": "E72",
+      "finding": "Objection: Concern about customer-data security and ISO certi"
+    },
+    {
+      "turn": 11,
+      "speaker": "Rahul",
+      "quote": "Totally secure, we are ISO 27001 certified and compliant with every standard.",
+      "status": "exact",
+      "verified": true,
+      "id": "E73",
+      "finding": "Objection: Concern about customer-data security and ISO certi"
+    },
+    {
+      "turn": 12,
+      "speaker": "Meera",
+      "quote": "I think we need to discuss this internally first.",
+      "status": "exact",
+      "verified": true,
+      "id": "E74",
+      "finding": "Objection: Needs to discuss the proposal internally first"
+    },
+    {
+      "turn": 13,
+      "speaker": "Rahul",
+      "quote": "Sure, I will send you something. Let's talk soon.",
+      "status": "exact",
+      "verified": true,
+      "id": "E75",
+      "finding": "Objection: Needs to discuss the proposal internally first"
+    }
+  ],
+  "evidence_total": 75,
+  "evidence_verified": 75,
+  "audit": [
+    "Fact verdict 'inaccurate' changed to 'unsupported' (no approved quote could be verified): Brightwave Digital is compliant with every standard."
+  ],
+  "agents": [
+    {
+      "name": "Discovery Agent",
+      "ok": true,
+      "seconds": 40.3,
+      "error": ""
+    },
+    {
+      "name": "Solution & Objection Agent",
+      "ok": true,
+      "seconds": 174.9,
+      "error": ""
+    },
+    {
+      "name": "Closing Agent",
+      "ok": true,
+      "seconds": 4.9,
+      "error": ""
+    },
+    {
+      "name": "Compliance Agent",
+      "ok": true,
+      "seconds": 96.5,
+      "error": ""
+    },
+    {
+      "name": "Evidence Collector Agent",
+      "ok": true,
+      "seconds": 31.3,
+      "error": ""
+    },
+    {
+      "name": "Fact-Check Agent",
+      "ok": true,
+      "seconds": 165.0,
+      "error": ""
+    },
+    {
+      "name": "Coach Agent",
+      "ok": true,
+      "seconds": 114.4,
+      "error": ""
+    }
+  ],
+  "knowledge_used": [
+    "01_products_and_services.md > AI Support Chatbot",
+    "01_products_and_services.md > About Brightwave Digital",
+    "01_products_and_services.md > Data and Analytics Dashboards",
+    "01_products_and_services.md > Pricing and commercial terms",
+    "01_products_and_services.md > Security and data handling",
+    "01_products_and_services.md > What we do not offer",
+    "02_faq.md > Are you ISO 27001 certified?",
+    "02_faq.md > Can AI replace our team?",
+    "02_faq.md > Can you integrate with our existing systems?",
+    "02_faq.md > Can you offer a discount?",
+    "02_faq.md > Do you build blockchain or IoT solutions?",
+    "02_faq.md > Do you use our data to train AI models?",
+    "02_faq.md > Does the chatbot work on WhatsApp?",
+    "02_faq.md > How accurate is the chatbot?",
+    "02_faq.md > How long does a pilot take?",
+    "02_faq.md > How long is the contract?",
+    "02_faq.md > How much does a pilot cost?",
+    "02_faq.md > What support do you provide after launch?",
+    "02_faq.md > Where is our data stored and who can see it?",
+    "02_faq.md > Which languages does the chatbot support?"
+  ],
+  "method": "meaning (embeddings: nvidia/nemotron-3.5-embed-1b)"
+}

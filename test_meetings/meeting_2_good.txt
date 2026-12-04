@@ -1,0 +1,27 @@
+Rahul: Hi Meera, thanks for making time. Today I'd like to understand how your support team works and what you want to fix, and then see if we can help. We have about 30 minutes. Does that work?
+Meera: That works. I'm the operations head for a retail chain with about 40 stores. Our support team is overloaded, and I'm hoping to find something that helps without hiring a lot more people. We tried adding temporary staff last year, but training them took weeks and the quality dropped.
+Rahul: How do customer emails reach your team today?
+Meera: Customers email a shared inbox, and five people reply manually. We get around 800 emails a day, and during sales it goes much higher. People copy and paste the same answers again and again, so mistakes happen too, and sometimes two people answer the same customer without knowing.
+Rahul: What is the hardest part of that for the team?
+Meera: Reply time, mainly. It averages two days. Most emails are the same questions about orders, returns and refunds, so the tricky cases wait even longer. Our best people spend their whole day on routine questions, and they are getting tired of it.
+Rahul: What does the two-day wait cost you?
+Meera: More complaints and bad reviews, which hurts our newer stores especially. Our manager wants the reply time under four hours, and he has asked me to show progress this quarter. If we miss it, he will push for hiring, which we would rather avoid.
+Rahul: Let me check I have this right: 800 emails a day, five people, two-day replies, mostly repeated questions, and a goal of under four hours. Is that correct?
+Meera: Yes, exactly. And quality matters a lot. We don't want wrong answers going out to customers, especially about refunds, because that creates even more complaints.
+Rahul: Understood. Who makes the final decision on something like this, and who else is involved?
+Meera: Our operations director signs off on the budget, and IT has to approve anything that touches customer data. I would be the one running it day to day, and our head of customer care would also want a say on the answers.
+Rahul: And what would you judge a solution on?
+Meera: Mostly accuracy on our real questions, how fast we can start, and a security review from IT. Hindi support matters too, because many of our customers write in Hindi, and WhatsApp is where a lot of them already reach out to us.
+Rahul: Thank you. One option is a support chatbot that answers the repeated questions about orders and returns and passes harder cases to your team. It works on website chat and WhatsApp, in English, Hindi and Spanish at launch. Does that fit?
+Meera: It sounds relevant. But I think it may be expensive, and we also have a vendor for our website, so I don't want to disrupt that relationship or create a mess with two suppliers.
+Rahul: That's fair, cost matters. What are you comparing it with, and what result would make it worth it for you?
+Meera: Our budget this year, mostly. If reply time dropped a lot and complaints went down, it would be worth it, but I would need clear numbers to show the director before he agrees to anything.
+Rahul: Makes sense. Reply time and complaints are numbers we can measure in a pilot. Pilots typically range from fifteen to thirty thousand dollars depending on scope, and our sales lead will send a written proposal after this call. It would sit alongside your website, not replace it.
+Meera: A pilot sounds reasonable. How long would it take to get started and see results?
+Rahul: A pilot takes six to eight weeks from kickoff, on one use case such as orders and returns. We can't promise a specific accuracy up front, but we agree a target with you and measure it on your own questions.
+Meera: Good, that is the kind of honesty I was hoping for. Where would our customer data go, and are you ISO certified? IT will ask me both of those immediately.
+Rahul: Data stays in your own cloud account or a region you choose, encrypted in transit and at rest, and we sign an NDA first. ISO 27001 certification is in progress, but we don't have it yet. I can bring our security team into a call with your IT team. Would you be willing to sponsor this with your director?
+Meera: Yes, I'm happy to sponsor it. Please include IT, and I will make sure our head of customer care joins as well, since she knows the common questions better than anyone.
+Rahul: Let me summarise. I will send you a recap today, and our sales lead sends the pilot proposal by next Thursday. I'll book a 30 minute call with your IT team and our security team next Tuesday at 3 PM to cover data handling. Does that work?
+Meera: Tuesday at 3 works for me, and I will confirm with IT this afternoon.
+Rahul: Perfect, I will send the invite. Thanks, Meera.

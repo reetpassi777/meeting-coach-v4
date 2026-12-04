@@ -1,0 +1,7 @@
+__pycache__/
+.env
+*.log
+eval_log*.txt
+nohup.out
+.DS_Store
+embeddings_cache.json
